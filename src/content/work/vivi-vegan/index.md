@@ -1,26 +1,19 @@
 ---
-title: Proyecto de marca
+title: Vivi Vegan
 headline: "[Bajada del caso en una línea]"
 summary: "[Resumen del caso: qué era, para quién y qué hiciste. Entre 40 y 240 caracteres.]"
 disciplines: [branding]
 sector: "[Rubro]"
-year: 2026
+year: 2023
 color: "#E4572E"
 ink: dark
 cover: ./cover.jpg
-coverAlt: "Portada provisoria de Proyecto de marca"
+coverAlt: "Pieza para redes de Vivi Vegan"
 stills:
-  - src: ./still-1.jpg
-    alt: "Imagen provisoria 1 de Proyecto de marca"
-  - src: ./still-2.jpg
-    alt: "Imagen provisoria 2 de Proyecto de marca"
-results:
-  - value: "00"
-    label: "[Resultado 1]"
-  - value: "00"
-    label: "[Resultado 2]"
-  - value: "00"
-    label: "[Resultado 3]"
+  - src: ./cover.jpg
+    alt: "Pieza para redes de Vivi Vegan"
+  - src: ./cover.jpg
+    alt: "Pieza para redes de Vivi Vegan"
 order: 4
 ---
 
