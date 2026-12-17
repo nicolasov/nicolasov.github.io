@@ -3,6 +3,8 @@ export const siteConfig = {
   name: "Nicolás Oliva Vélez",
   siteUrl: "https://nicolasov.github.io",
   socialImage: "/og-image.png",
+  /** Google Analytics 4 (sólo en el sitio publicado, no en desarrollo). */
+  analyticsId: "G-YNBZLYVW3S",
   email: "nicolasolivavelez@gmail.com",
   socials: [{ label: "LinkedIn", href: "https://www.linkedin.com/in/nicolasolivavelez" }],
 };

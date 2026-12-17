@@ -56,7 +56,7 @@ Cada push a `main` publica el sitio (`.github/workflows/deploy.yml`, Pages con G
 
 - Push a `main` y la configuración de Pages del repositorio.
 - Cambiar textos públicos que no estén aprobados en `work/`.
-- Agregar servicios externos (formularios, analítica, fuentes de terceros).
+- Agregar servicios externos (formularios, analítica, fuentes de terceros). Google Analytics 4 (`analyticsId` en `src/config/site.ts`) lo aprobó Nico el 2026-12-17; se carga sólo en el build, no en `npm run dev`.
 - Actualizar dependencias por `npm audit fix --force`: baja la versión de Astro.
 
 ## Novedades de Ariadna tratadas
