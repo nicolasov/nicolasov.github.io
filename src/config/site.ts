@@ -8,16 +8,10 @@ export const siteConfig = {
   language: "es",
   locale: "es_AR",
   socialImage: "/og-image.png",
-  /** Placeholder: reemplazar por el mail real. */
-  email: "tu-email@example.com",
+  email: "nicolasolivavelez@gmail.com",
   /** El botón del encabezado. */
   action: { label: "Escribime", href: "/contact/" },
-  /** Los perfiles con "#" son placeholders. */
-  socials: [
-    { label: "GitHub", href: "https://github.com/nicolasov" },
-    { label: "LinkedIn", href: "#" },
-    { label: "Instagram", href: "#" },
-  ],
+  socials: [{ label: "LinkedIn", href: "https://www.linkedin.com/in/nicolasolivavelez" }],
 };
 
 /** La frase de presentación de la portada. */
