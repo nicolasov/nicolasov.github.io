@@ -1,0 +1,55 @@
+---
+import { alternatePath, t } from "@/i18n/ui";
+
+interface Props {
+  class?: string;
+}
+
+const { class: className } = Astro.props;
+const other = alternatePath(Astro.url);
+const label = t(other.lang === "en" ? "es" : "en").switchTo;
+---
+
+<a
+  href={other.path}
+  hreflang={other.lang}
+  lang={other.lang}
+  class:list={["lang-switch", className]}
+  aria-label={label}
+  title={label}
+  data-lang-switch={other.lang}
+>
+  {other.lang.toUpperCase()}
+</a>
+
+<style>
+  .lang-switch {
+    display: inline-grid;
+    place-items: center;
+    min-width: 2.75rem;
+    height: 2.75rem;
+    padding-inline: 0.6rem;
+    border-radius: 999px;
+    box-shadow: inset 0 0 0 1px currentColor;
+    font-size: 0.85rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    opacity: 0.85;
+    transition: opacity 0.3s;
+  }
+
+  .lang-switch:hover {
+    opacity: 1;
+  }
+</style>
+
+<script>
+  /* Al elegir un idioma a mano, se recuerda y la detección no vuelve a intervenir. */
+  document.querySelectorAll<HTMLAnchorElement>("[data-lang-switch]").forEach((link) =>
+    link.addEventListener("click", () => {
+      try {
+        localStorage.setItem("lang", link.dataset.langSwitch ?? "");
+      } catch {}
+    }),
+  );
+</script>

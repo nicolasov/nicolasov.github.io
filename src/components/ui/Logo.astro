@@ -1,18 +1,20 @@
 ---
 import { siteConfig } from "@/config/site";
+import { getLang, t } from "@/i18n/ui";
 
 interface Props {
   class?: string;
 }
 
 const { class: className } = Astro.props;
+const role = t(getLang(Astro.url)).role;
 ---
 
 <span class:list={["logo", className]}>
   <span class="logo-mark" aria-hidden="true"></span>
   <span class="logo-text">
     <span class="logo-word">{siteConfig.name}</span>
-    <span class="logo-role">{siteConfig.role}</span>
+    <span class="logo-role">{role}</span>
   </span>
 </span>
 

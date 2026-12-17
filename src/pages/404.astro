@@ -3,15 +3,17 @@ import Button from "@/components/ui/Button.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 ---
 
-<BaseLayout title="Página no encontrada" description="La página que buscás no existe." noindex>
+<BaseLayout title="Página no encontrada · Page not found" description="La página que buscás no existe. This page does not exist." noindex>
   <section
     class="shell flex min-h-svh flex-col justify-end pt-(--header-h) pb-[clamp(3rem,8vw,7rem)]"
   >
     <h1 class="display display-xxl">
       <span class="mask-line" style="--i:1"><span>Acá no hay nada.</span></span>
     </h1>
-    <div class="rise mt-10" style="--i:4">
+    <p class="rise lead mt-6" style="--i:3" lang="en">Nothing here.</p>
+    <div class="rise mt-10 flex flex-wrap gap-3" style="--i:4">
       <Button href="/" label="Volver al inicio" />
+      <Button href="/en/" label="Back home" variant="ghost" arrow={false} />
     </div>
   </section>
 </BaseLayout>

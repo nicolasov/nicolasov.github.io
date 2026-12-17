@@ -2,15 +2,17 @@
 import Icon from "@/components/ui/Icon.astro";
 import Roll from "@/components/ui/Roll.astro";
 import { siteConfig } from "@/config/site";
+import { getLang, t } from "@/i18n/ui";
 
 const year = new Date().getFullYear();
+const text = t(getLang(Astro.url));
 ---
 
 <footer class="site-footer on-ink">
   <div class="shell flex flex-wrap items-center justify-between gap-x-8 gap-y-3 py-8 text-sm">
     <p class="text-mute">© {year} {siteConfig.name}.</p>
     <a href="#top" class="inline-flex items-center gap-1.5 text-ink">
-      <Roll text="Volver arriba" />
+      <Roll text={text.backToTop} />
       <Icon name="arrow-up" class="size-3.5" />
     </a>
   </div>

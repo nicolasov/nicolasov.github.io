@@ -11,7 +11,7 @@ export default defineConfig({
   server: { port: 3016, host: "127.0.0.1" },
   /* Class scoping lets a component's styles reach child components it passes `class` to. */
   scopedStyleStrategy: "class",
-  integrations: [sitemap()],
+  integrations: [sitemap({ i18n: { defaultLocale: "es", locales: { es: "es", en: "en" } } })],
   vite: {
     plugins: [tailwindcss()],
     server: { strictPort: true },

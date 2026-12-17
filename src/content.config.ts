@@ -42,4 +42,32 @@ const work = defineCollection({
     }),
 });
 
-export const collections = { work };
+/**
+ * La versión en inglés de un caso: `index.en.md` en la misma carpeta. Sólo lleva
+ * los textos; imágenes, color, año y disciplinas salen de `index.md`. Lo que
+ * falte se muestra en español.
+ */
+const workEn = defineCollection({
+  loader: glob({
+    base: "./src/content/work",
+    pattern: "*/index.en.md",
+    generateId: ({ entry }) => entry.replace(/\/index\.en\.md$/, ""),
+  }),
+  schema: z.object({
+    headline: z.string().max(60).optional(),
+    summary: z.string().min(40).max(240).optional(),
+    sector: z.string().optional(),
+    location: z.string().optional(),
+    coverAlt: z.string().optional(),
+    /** Los textos alternativos de `stills`, en el mismo orden. */
+    stillsAlt: z.array(z.string()).optional(),
+    results: z
+      .array(z.object({ value: z.string(), label: z.string() }))
+      .max(4)
+      .optional(),
+    testimonial: z.object({ quote: z.string(), name: z.string(), role: z.string() }).optional(),
+    credits: z.array(z.object({ role: z.string(), name: z.string() })).optional(),
+  }),
+});
+
+export const collections = { work, workEn };

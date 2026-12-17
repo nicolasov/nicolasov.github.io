@@ -1,25 +1,32 @@
 ---
 import Icon from "@/components/ui/Icon.astro";
+import LangSwitch from "@/components/ui/LangSwitch.astro";
 import Logo from "@/components/ui/Logo.astro";
-import { navigation, siteConfig } from "@/config/site";
+import { siteConfig } from "@/config/site";
+import { getLang, localize, navigation, t } from "@/i18n/ui";
 import { outbound } from "@/lib/links";
 import { socialIcon } from "@/lib/socials";
 
 const path = Astro.url.pathname;
+const lang = getLang(Astro.url);
+const text = t(lang);
 ---
 
-<dialog id="menu" class="menu on-ink" aria-label="Menú">
+<dialog id="menu" class="menu on-ink" aria-label={text.menu}>
   <div class="shell flex min-h-full flex-col">
     <div class="flex h-(--header-h) items-center justify-between">
-      <a href="/" aria-label={`${siteConfig.name}, inicio`}><Logo /></a>
-      <button type="button" class="menu-close" aria-label="Cerrar menú" data-menu-close>
+      <a href={localize("/", lang)} aria-label={`${siteConfig.name}, ${text.home}`}><Logo /></a>
+      <div class="flex items-center gap-3">
+      <LangSwitch />
+      <button type="button" class="menu-close" aria-label={text.closeMenu} data-menu-close>
         <Icon name="x" class="size-7" stroke={1.5} />
       </button>
+      </div>
     </div>
-    <nav aria-label="Menú" class="flex-1 py-10">
+    <nav aria-label={text.menu} class="flex-1 py-10">
       <ul>
         {
-          navigation.map((link, index) => (
+          navigation(lang).map((link, index) => (
             <li class="menu-item" style={`--i:${index}`}>
               <a href={link.href} class="display menu-link" aria-current={!link.href.includes("#") && path.startsWith(link.href) ? "page" : undefined}>
                 <span class="meta">{String(index + 1).padStart(2, "0")}</span>

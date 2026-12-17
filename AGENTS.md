@@ -10,8 +10,15 @@ Sitio personal de Nicolás Oliva Vélez: portfolio con sus casos y, más adelant
 
 - Repositorio: `nicolasov/nicolasov.github.io`. **Es público.**
 - **Dos nombres, un proyecto.** La carpeta local se llama `prj0016-personal-site` (convención de nicOS) y el repositorio en GitHub, `nicolasov.github.io`. GitHub Pages sólo publica en la raíz `https://nicolasov.github.io` desde un repositorio con ese nombre exacto; con otro nombre el sitio quedaría en `nicolasov.github.io/<repo>/`. Nico eligió el 2026-12-17 mantenerlo así, frente a dos alternativas: un segundo repositorio que copie el sitio armado (más piezas y un token guardado) o un dominio propio (con dominio, el repositorio sí puede renombrarse a `prj0016-personal-site`). No renombres el repositorio sin un dominio propio configurado: el sitio dejaría de verse en la raíz.
-- Páginas: inicio (frase y grilla de casos), una página por caso y contacto. No hay blog, servicios, equipo, relojes ni FAQ: se sacaron a propósito.
+- Páginas: inicio (frase y grilla de casos), una página por caso y contacto, en español (`/`) y en inglés (`/en/`). No hay blog, servicios, equipo, relojes ni FAQ: se sacaron a propósito.
 - Cómo sumar un caso: `README.md`.
+
+## Idiomas
+
+- Textos fijos en `src/i18n/ui.ts`, siempre en los dos idiomas a la vez. Las páginas de `src/pages/` y `src/pages/en/` son envoltorios: el contenido está en `src/views/`.
+- Cada caso: `index.md` (español, fuente) e `index.en.md` (traducción, sólo textos).
+- Detección (script en `BaseLayout.astro`): en la primera visita, si el primer idioma del navegador empieza con «es» muestra español y si no, inglés. Lo guarda en `localStorage` (`lang`) y desde ahí manda el botón ES/EN. Los buscadores no se redirigen; `hreflang` indica las dos versiones.
+- Las traducciones de textos públicos también se aprueban en `work/` antes de publicarse.
 
 ## De dónde salen los textos
 

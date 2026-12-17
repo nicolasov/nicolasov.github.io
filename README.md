@@ -23,7 +23,7 @@ barra. Detalle y alternativas en `AGENTS.md`.
    en minúsculas y con guiones: es la URL (`/work/<nombre-del-caso>/`).
 2. Poner ahí las imágenes: `cover.jpg` (horizontal, 2400 × 1600) y, si querés,
    `still-1.jpg` (vertical) y `still-2.jpg` (horizontal).
-3. Crear `index.md` en la misma carpeta. Lo más simple es copiar el de otro caso
+3. Crear `index.md` (español) en la misma carpeta. Lo más simple es copiar el de otro caso
    y cambiar título, bajada, resumen, color, resultados y texto.
 
 La grilla de inicio y el enlace "Siguiente caso" se arman solos, según `order`
@@ -31,9 +31,24 @@ La grilla de inicio y el enlace "Siguiente caso" se arman solos, según `order`
 
 Las disciplinas posibles están en `src/config/work.ts`.
 
+### Versión en inglés
+
+En la misma carpeta, `index.en.md` con los textos en inglés: `headline`,
+`summary`, `sector`, `results`, `stillsAlt` (textos alternativos de las imágenes,
+en orden) y el cuerpo. Imágenes, color, año y disciplinas salen de `index.md`. Si
+falta `index.en.md`, la versión en inglés muestra el caso en español.
+
+## Idiomas
+
+El sitio está en español (`/`) y en inglés (`/en/`). La primera vez muestra el
+idioma del navegador del visitante; el botón ES/EN del encabezado lo cambia y se
+recuerda. Los textos fijos (menú, botones, frase de presentación) están en los dos
+idiomas en `src/i18n/ui.ts`.
+
 ## Otros datos
 
-La frase de presentación, el mail y los perfiles están en `src/config/site.ts`.
+El mail y los perfiles están en `src/config/site.ts`; la frase de presentación, en
+`src/i18n/ui.ts` (`intro`).
 
 ## Créditos y licencias
 

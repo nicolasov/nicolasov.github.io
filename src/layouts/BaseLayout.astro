@@ -5,6 +5,7 @@ import MenuDialog from "@/components/chrome/MenuDialog.astro";
 import SiteFooter from "@/components/chrome/SiteFooter.astro";
 import SiteHeader from "@/components/chrome/SiteHeader.astro";
 import { siteConfig } from "@/config/site";
+import { alternatePath, getLang, localize, t } from "@/i18n/ui";
 import { websiteSchema } from "@/lib/schema";
 import "@/styles/global.css";
 
@@ -23,9 +24,13 @@ interface Props {
   headerSurface?: string;
 }
 
+const lang = getLang(Astro.url);
+const text = t(lang);
+const alternate = alternatePath(Astro.url);
+
 const {
-  title = siteConfig.title,
-  description = siteConfig.description,
+  title = text.title,
+  description = text.description,
   image,
   imageAlt,
   type = "website",
@@ -39,12 +44,13 @@ const card = image ? await getImage({ src: image, width: 1200, height: 630, fit:
 const socialImage = card?.src ?? siteConfig.socialImage;
 const absoluteImage = new URL(socialImage, siteConfig.siteUrl).toString();
 const canonical = new URL(Astro.url.pathname, siteConfig.siteUrl).toString();
-const pageTitle = title === siteConfig.title ? title : `${title} | ${siteConfig.name}`;
-const schema = structuredData ?? websiteSchema();
+const pageTitle = title === text.title ? title : `${title} | ${siteConfig.name}`;
+const schema = structuredData ?? websiteSchema(lang);
+const hrefFor = (path: string) => new URL(path, siteConfig.siteUrl).toString();
 ---
 
 <!doctype html>
-<html lang={siteConfig.language}>
+<html lang={text.htmlLang}>
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -55,9 +61,18 @@ const schema = structuredData ?? websiteSchema();
     <meta name="theme-color" content="#f3f1ec" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="canonical" href={canonical} />
+    {
+      !noindex && (
+        <>
+          <link rel="alternate" hreflang="es" href={hrefFor(localize(alternate.bare, "es"))} />
+          <link rel="alternate" hreflang="en" href={hrefFor(localize(alternate.bare, "en"))} />
+          <link rel="alternate" hreflang="x-default" href={hrefFor(localize(alternate.bare, "es"))} />
+        </>
+      )
+    }
     <link rel="sitemap" href="/sitemap-index.xml" />
     {noindex && <meta name="robots" content="noindex, nofollow" />}
-    <meta property="og:locale" content={siteConfig.locale} />
+    <meta property="og:locale" content={text.ogLocale} />
     <meta property="og:type" content={type} />
     <meta property="og:site_name" content={siteConfig.name} />
     <meta property="og:title" content={pageTitle} />
@@ -66,12 +81,30 @@ const schema = structuredData ?? websiteSchema();
     <meta property="og:image" content={absoluteImage} />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content={imageAlt ?? `${siteConfig.name}: ${siteConfig.tagline}`} />
+    <meta property="og:image:alt" content={imageAlt ?? `${siteConfig.name}: ${text.role}`} />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={absoluteImage} />
     <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)} />
+    <script is:inline>
+      /* Primera visita: muestra el idioma del navegador. Después manda lo que se eligió con el botón ES/EN. */
+      (() => {
+        try {
+          if (/bot|crawl|spider|slurp|lighthouse|preview/i.test(navigator.userAgent)) return;
+          const path = location.pathname;
+          const onEn = /^\/en(\/|$)/.test(path);
+          let lang = localStorage.getItem("lang");
+          if (!lang) {
+            const first = (navigator.languages?.[0] || navigator.language || "es").toLowerCase();
+            lang = first.startsWith("es") ? "es" : "en";
+            localStorage.setItem("lang", lang);
+          }
+          if (lang === "en" && !onEn) location.replace("/en" + path + location.hash);
+          else if (lang === "es" && onEn) location.replace((path.replace(/^\/en/, "") || "/") + location.hash);
+        } catch {}
+      })();
+    </script>
     <script is:inline>
       (() => {
         const timelines = typeof CSS !== "undefined" && CSS.supports?.("animation-timeline: view()");
@@ -94,7 +127,7 @@ const schema = structuredData ?? websiteSchema();
     </script>
   </head>
   <body id="top">
-    <a class="skip-link" href="#content">Ir al contenido</a>
+    <a class="skip-link" href="#content">{text.skip}</a>
     <SiteHeader tone={headerTone} surface={headerSurface} />
     <main id="content" class="page">
       <slot />
