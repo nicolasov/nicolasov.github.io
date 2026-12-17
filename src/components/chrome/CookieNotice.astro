@@ -1,0 +1,64 @@
+---
+import { getLang, t } from "@/i18n/ui";
+
+const text = t(getLang(Astro.url));
+---
+
+<div class="cookie-notice" role="region" aria-label="Cookies" data-cookie-notice hidden>
+  <p>{text.cookiesText}</p>
+  <div class="flex gap-2">
+    <button type="button" class="btn btn-ghost" data-cookie="no">{text.cookiesReject}</button>
+    <button type="button" class="btn" data-cookie="yes">{text.cookiesAccept}</button>
+  </div>
+</div>
+
+<style>
+  .cookie-notice {
+    position: fixed;
+    inset-inline: 1rem;
+    bottom: 1rem;
+    z-index: 60;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 1rem;
+    max-width: 40rem;
+    margin-inline: auto;
+    padding: 1rem 1.25rem;
+    border-radius: 1rem;
+    background: var(--color-paper, #f2f0ea);
+    box-shadow: 0 10px 40px rgb(0 0 0 / 0.18);
+    font-size: 0.9rem;
+  }
+
+  .cookie-notice[hidden] {
+    display: none;
+  }
+
+  .cookie-notice p {
+    flex: 1 1 16rem;
+    margin: 0;
+  }
+</style>
+
+<script>
+  /* Pregunta una sola vez; la respuesta queda en localStorage ("cookies": "yes" o "no"). */
+  const notice = document.querySelector<HTMLElement>("[data-cookie-notice]");
+  let saved: string | null = null;
+  try {
+    saved = localStorage.getItem("cookies");
+  } catch {}
+  if (notice && !saved) notice.hidden = false;
+  notice?.querySelectorAll<HTMLButtonElement>("[data-cookie]").forEach((button) =>
+    button.addEventListener("click", () => {
+      const choice = button.dataset.cookie ?? "no";
+      try {
+        localStorage.setItem("cookies", choice);
+      } catch {}
+      const w = window as unknown as { gtag?: (...args: unknown[]) => void };
+      if (choice === "yes") w.gtag?.("consent", "update", { analytics_storage: "granted" });
+      notice.hidden = true;
+    }),
+  );
+</script>

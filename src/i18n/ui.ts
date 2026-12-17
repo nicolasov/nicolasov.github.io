@@ -38,6 +38,9 @@ export const ui = {
     credits: "Créditos",
     nextCase: "Siguiente caso",
     switchTo: "Read in English",
+    cookiesText: "Uso cookies de Google Analytics para saber cuánta gente visita el sitio.",
+    cookiesAccept: "Aceptar",
+    cookiesReject: "Rechazar",
   },
   en: {
     htmlLang: "en",
@@ -72,6 +75,9 @@ export const ui = {
     credits: "Credits",
     nextCase: "Next project",
     switchTo: "Leer en español",
+    cookiesText: "I use Google Analytics cookies to see how many people visit the site.",
+    cookiesAccept: "Accept",
+    cookiesReject: "Decline",
   },
 } as const;
 
