@@ -9,11 +9,11 @@
     "node": ">=22.23.4"
   },
   "scripts": {
-    "dev": "astro dev --host 127.0.0.1",
+    "dev": "astro dev",
     "build": "astro build",
     "check": "astro check",
     "release:check": "npm run check && npm run build && npm run format:check",
-    "preview": "astro preview --host 127.0.0.1",
+    "preview": "astro preview",
     "astro": "astro",
     "format": "prettier --write .",
     "format:check": "prettier --check ."

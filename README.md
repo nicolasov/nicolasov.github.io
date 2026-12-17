@@ -8,6 +8,8 @@ npm install
 npm run dev
 ```
 
+El servidor local queda en <http://127.0.0.1:3016>. Las instrucciones para agentes están en `AGENTS.md` y el último estado, en `docs/handoffs/`.
+
 ## Sumar un caso
 
 1. Crear la carpeta `src/content/work/<nombre-del-caso>/`. El nombre va en inglés,
