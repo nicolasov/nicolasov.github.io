@@ -10,6 +10,13 @@ npm run dev
 
 El servidor local queda en <http://127.0.0.1:3016>. Las instrucciones para agentes están en `AGENTS.md` y el último estado, en `docs/handoffs/`.
 
+## Nombres
+
+En la Mac el proyecto es la carpeta `prj0016-personal-site`; en GitHub, el
+repositorio `nicolasov.github.io`. Son lo mismo. GitHub Pages exige ese nombre de
+repositorio para publicar en `https://nicolasov.github.io`, sin nada después de la
+barra. Detalle y alternativas en `AGENTS.md`.
+
 ## Sumar un caso
 
 1. Crear la carpeta `src/content/work/<nombre-del-caso>/`. El nombre va en inglés,

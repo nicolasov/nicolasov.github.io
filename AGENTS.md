@@ -8,7 +8,8 @@ Puerto: 3016 (asignado, ver `../prj0000-nic-os/PUERTOS.md`)
 
 Sitio personal de Nicolás Oliva Vélez: portfolio con sus casos y, más adelante, CV. Astro estático sobre el tema [Lucenta](https://github.com/xocothemes/lucenta) (MIT), publicado en <https://nicolasov.github.io> con GitHub Pages.
 
-- Repositorio: `nicolasov/nicolasov.github.io`. **Es público.** El nombre no sigue la convención `prjNNNN-…` porque Pages lo exige para publicar en la raíz.
+- Repositorio: `nicolasov/nicolasov.github.io`. **Es público.**
+- **Dos nombres, un proyecto.** La carpeta local se llama `prj0016-personal-site` (convención de nicOS) y el repositorio en GitHub, `nicolasov.github.io`. GitHub Pages sólo publica en la raíz `https://nicolasov.github.io` desde un repositorio con ese nombre exacto; con otro nombre el sitio quedaría en `nicolasov.github.io/<repo>/`. Nico eligió el 2026-12-17 mantenerlo así, frente a dos alternativas: un segundo repositorio que copie el sitio armado (más piezas y un token guardado) o un dominio propio (con dominio, el repositorio sí puede renombrarse a `prj0016-personal-site`). No renombres el repositorio sin un dominio propio configurado: el sitio dejaría de verse en la raíz.
 - Páginas: inicio (frase y grilla de casos), una página por caso y contacto. No hay blog, servicios, equipo, relojes ni FAQ: se sacaron a propósito.
 - Cómo sumar un caso: `README.md`.
 
