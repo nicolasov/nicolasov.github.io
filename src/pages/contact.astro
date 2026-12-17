@@ -1,0 +1,38 @@
+---
+import Icon from "@/components/ui/Icon.astro";
+import { siteConfig } from "@/config/site";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { outbound } from "@/lib/links";
+import { socialIcon } from "@/lib/socials";
+---
+
+<BaseLayout title="Contacto" description={`Escribile a ${siteConfig.name}.`}>
+  <section
+    class="shell flex min-h-svh flex-col justify-center pt-(--header-h) pb-[clamp(4rem,8vw,7rem)]"
+  >
+    <h1 class="display display-xl">
+      <span class="mask-line" style="--i:1"><span>Hablemos.</span></span>
+    </h1>
+    <p class="rise mt-[clamp(2.5rem,5vw,4rem)]" style="--i:3">
+      <a href={`mailto:${siteConfig.email}`} class="display display-md link-under break-all">
+        {siteConfig.email}
+      </a>
+    </p>
+    <ul class="rise mt-10 flex flex-wrap gap-3" style="--i:4">
+      {
+        siteConfig.socials.map((social) => (
+          <li>
+            <a
+              href={social.href}
+              class="btn btn-ghost btn-plain"
+              {...outbound(social.href, "me noopener")}
+            >
+              <Icon name={socialIcon(social.label)} class="size-5" />
+              {social.label}
+            </a>
+          </li>
+        ))
+      }
+    </ul>
+  </section>
+</BaseLayout>

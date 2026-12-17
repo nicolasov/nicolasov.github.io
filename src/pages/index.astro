@@ -1,0 +1,29 @@
+---
+import WorkCard from "@/components/work/WorkCard.astro";
+import { intro } from "@/config/site";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { noOrphan } from "@/lib/format";
+import { getWork } from "@/lib/work";
+
+const work = await getWork();
+---
+
+<BaseLayout>
+  <section class="shell pt-[calc(var(--header-h)+clamp(3rem,7vw,7rem))]">
+    <h1 class="display display-xl max-w-[16ch]">
+      <span class="mask-line" style="--i:1"><span>{noOrphan(intro)}</span></span>
+    </h1>
+  </section>
+
+  <section id="work" class="shell section scroll-mt-(--header-h)" aria-label="Trabajos">
+    <div class="grid gap-x-8 gap-y-14 md:grid-cols-2">
+      {
+        work.map((item, index) => (
+          <div class="reveal">
+            <WorkCard work={item} eager={index < 2} />
+          </div>
+        ))
+      }
+    </div>
+  </section>
+</BaseLayout>

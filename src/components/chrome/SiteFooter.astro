@@ -1,0 +1,28 @@
+---
+import Icon from "@/components/ui/Icon.astro";
+import Roll from "@/components/ui/Roll.astro";
+import { siteConfig } from "@/config/site";
+
+const year = new Date().getFullYear();
+---
+
+<footer class="site-footer on-ink">
+  <div class="shell flex flex-wrap items-center justify-between gap-x-8 gap-y-3 py-8 text-sm">
+    <p class="text-mute">© {year} {siteConfig.name}.</p>
+    <a href="#top" class="inline-flex items-center gap-1.5 text-ink">
+      <Roll text="Volver arriba" />
+      <Icon name="arrow-up" class="size-3.5" />
+    </a>
+  </div>
+</footer>
+
+<style>
+  .site-footer {
+    position: relative;
+  }
+
+  /* Solo cuando la página termina en una sección de color, que se pegaría al pie. */
+  :global(.page:has(> :is(.on-ink, .on-tint):last-child)) + .site-footer {
+    border-top: 1px solid var(--line);
+  }
+</style>
