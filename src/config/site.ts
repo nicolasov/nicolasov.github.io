@@ -1,9 +1,11 @@
 /** Datos del sitio. Lo que está [entre corchetes] o dice "tu-" es un placeholder. */
 export const siteConfig = {
-  name: "Nicolas Oliva Velez",
+  name: "Nicolás Oliva Vélez",
+  /** La línea bajo el nombre en el encabezado. */
+  role: "Diseñador gráfico",
   tagline: "Portfolio",
-  title: "Nicolas Oliva Velez — Portfolio",
-  description: "Portfolio personal de Nicolas Oliva Velez: trabajos, casos y contacto.",
+  title: "Nicolás Oliva Vélez — Portfolio",
+  description: "Portfolio personal de Nicolás Oliva Vélez: trabajos, casos y contacto.",
   siteUrl: "https://nicolasov.github.io",
   language: "es",
   locale: "es_AR",

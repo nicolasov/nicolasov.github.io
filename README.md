@@ -1,4 +1,4 @@
-# Portfolio de Nicolas Oliva Velez
+# Portfolio de Nicolás Oliva Vélez
 
 Sitio estático en Astro, publicado en <https://nicolasov.github.io>. Cada push a
 `main` lo publica con GitHub Actions.

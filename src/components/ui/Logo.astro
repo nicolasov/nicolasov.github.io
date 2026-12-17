@@ -10,7 +10,10 @@ const { class: className } = Astro.props;
 
 <span class:list={["logo", className]}>
   <span class="logo-mark" aria-hidden="true"></span>
-  <span class="logo-word">{siteConfig.name}</span>
+  <span class="logo-text">
+    <span class="logo-word">{siteConfig.name}</span>
+    <span class="logo-role">{siteConfig.role}</span>
+  </span>
 </span>
 
 <style>
@@ -23,6 +26,19 @@ const { class: className } = Astro.props;
     font-size: 1.4rem;
     letter-spacing: -0.06em;
     line-height: 1;
+  }
+
+  .logo-text {
+    display: grid;
+    gap: 0.2rem;
+  }
+
+  .logo-role {
+    font-family: var(--font-sans);
+    font-weight: 400;
+    font-size: 0.8rem;
+    letter-spacing: 0;
+    opacity: 0.75;
   }
 
   .logo-mark {
