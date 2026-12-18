@@ -4,15 +4,15 @@ headline: "Prospección comercial asistida por IA"
 summary: "Plataforma para organizar la prospección comercial y preparar el primer contacto con cada cliente."
 disciplines: [product, automation]
 sector: "Ventas"
-color: "#0F5C4A"
+color: "#5B4BDB"
 ink: light
 cover: ./cover.jpg
-coverAlt: "Pantalla de la plataforma de prospección"
+coverAlt: "Plataforma de prospección en un monitor, con la ficha de un negocio y su mensaje de presentación"
 stills:
   - src: ./cover.jpg
-    alt: "Pantalla de la plataforma de prospección"
+    alt: "Plataforma de prospección en un monitor, con la ficha de un negocio y su mensaje de presentación"
   - src: ./cover.jpg
-    alt: "Pantalla de la plataforma de prospección"
+    alt: "Plataforma de prospección en un monitor, con la ficha de un negocio y su mensaje de presentación"
 order: 2
 ---
 
