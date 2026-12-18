@@ -4,8 +4,8 @@ headline: "Sincronización de catálogo con Mercado Libre"
 summary: "Herramienta que sincroniza productos y precios entre una planilla de gestión, Mercado Libre y el sitio web de la tienda, y avisa cuando una publicación está por vencer."
 disciplines: [product, automation]
 sector: "Comercio electrónico"
-color: "#1B2FD0"
-ink: light
+color: "#FFE600"
+ink: dark
 cover: ./cover.jpg
 coverAlt: "Planilla de productos en una laptop y la tienda de Mercado Libre en un celular"
 stills:
