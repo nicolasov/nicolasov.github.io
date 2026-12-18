@@ -7,12 +7,12 @@ sector: "[Rubro]"
 color: "#1B2FD0"
 ink: light
 cover: ./cover.jpg
-coverAlt: "Portada provisoria de ML Sync"
+coverAlt: "Publicaciones en Mercado Libre sincronizadas por ML Sync"
 stills:
-  - src: ./still-1.jpg
-    alt: "Imagen provisoria 1 de ML Sync"
-  - src: ./still-2.jpg
-    alt: "Imagen provisoria 2 de ML Sync"
+  - src: ./cover.jpg
+    alt: "Publicaciones en Mercado Libre sincronizadas por ML Sync"
+  - src: ./cover.jpg
+    alt: "Publicaciones en Mercado Libre sincronizadas por ML Sync"
 order: 1
 ---
 
