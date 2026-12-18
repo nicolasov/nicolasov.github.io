@@ -226,6 +226,16 @@ const facts = [
     border-radius: var(--radius);
   }
 
+  /* En el celular, la portada ocupa todo el ancho; el color queda como franja de fondo arriba. */
+  @media (max-width: 47.99rem) {
+    .case-cover {
+      padding-inline: 0;
+    }
+    .cover-frame {
+      border-radius: 0;
+    }
+  }
+
   .case-prose :global(h2:first-child) {
     margin-top: 0;
   }

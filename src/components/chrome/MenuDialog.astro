@@ -126,8 +126,13 @@ const text = t(lang);
 
 <script>
   const menu = document.querySelector<HTMLDialogElement>("#menu");
-  const opener = document.querySelector<HTMLButtonElement>("[data-menu-open]");
-  opener?.addEventListener("click", () => menu?.showModal());
+  let opener: HTMLButtonElement | null = null;
+  document.querySelectorAll<HTMLButtonElement>("[data-menu-open]").forEach((button) =>
+    button.addEventListener("click", () => {
+      opener = button;
+      menu?.showModal();
+    }),
+  );
   menu?.querySelector("[data-menu-close]")?.addEventListener("click", () => menu.close());
   menu?.addEventListener("close", () => opener?.focus());
   /* Close before navigating so the page transition captures the page, not the menu. */

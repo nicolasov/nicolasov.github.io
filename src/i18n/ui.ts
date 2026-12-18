@@ -8,11 +8,13 @@ export const ui = {
   es: {
     htmlLang: "es",
     ogLocale: "es_AR",
-    role: "AI Automation Consultant | AI Agents & Websites\nUX/UI & Art Director",
+    role: "AI Automation Consultant\nUX/UI & Art Director",
     title: "Nicolás Oliva Vélez — Portfolio",
     description: "Portfolio personal de Nicolás Oliva Vélez: trabajos, casos y contacto.",
-    intro: "La IA me da velocidad y alcance. Mis más de 20 años de profesión, criterio y estética.",
+    intro:
+      "La IA me da velocidad y alcance, y más de 20 años de profesión me dan criterio y estética.",
     navWork: "Trabajos",
+    navCv: "CV",
     navContact: "Contacto",
     action: "Escribime",
     home: "inicio",
@@ -22,7 +24,11 @@ export const ui = {
     skip: "Ir al contenido",
     backToTop: "Volver arriba",
     workSection: "Trabajos",
+    recommendations: "Recomendaciones",
     contactTitle: "Contacto",
+    cvTitle: "Currículum",
+    cvDescription: "Currículum de Nicolás Oliva Vélez: experiencia, formación e idiomas.",
+    cvLinkedin: "Ver perfil en LinkedIn",
     contactHeading: "Hablemos.",
     contactDescription: "Escribile a Nicolás Oliva Vélez.",
     allWork: "Todos los trabajos",
@@ -44,11 +50,13 @@ export const ui = {
   en: {
     htmlLang: "en",
     ogLocale: "en_US",
-    role: "AI Automation Consultant | AI Agents & Websites\nUX/UI & Art Director",
+    role: "AI Automation Consultant\nUX/UI & Art Director",
     title: "Nicolás Oliva Vélez — Portfolio",
     description: "Personal portfolio of Nicolás Oliva Vélez: work, case studies and contact.",
-    intro: "AI gives me speed and reach. My 20+ years in the profession, judgment and aesthetics.",
+    intro:
+      "AI gives me speed and reach, and 20+ years in the profession give me judgment and aesthetics.",
     navWork: "Work",
+    navCv: "CV",
     navContact: "Contact",
     action: "Get in touch",
     home: "home",
@@ -58,7 +66,11 @@ export const ui = {
     skip: "Skip to content",
     backToTop: "Back to top",
     workSection: "Work",
+    recommendations: "Recommendations",
     contactTitle: "Contact",
+    cvTitle: "Résumé",
+    cvDescription: "Résumé of Nicolás Oliva Vélez: experience, education and languages.",
+    cvLinkedin: "View LinkedIn profile",
     contactHeading: "Let's talk.",
     contactDescription: "Get in touch with Nicolás Oliva Vélez.",
     allWork: "All work",
@@ -101,5 +113,6 @@ export const alternatePath = (url: URL) => {
 
 export const navigation = (lang: Lang) => [
   { label: t(lang).navWork, href: `${localize("/", lang)}#work` },
+  { label: t(lang).navCv, href: localize("/cv/", lang) },
   { label: t(lang).navContact, href: localize("/contact/", lang) },
 ];

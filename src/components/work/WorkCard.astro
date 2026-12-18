@@ -14,7 +14,7 @@ const { title, headline, cover, coverAlt, disciplines, color } = work.data;
 
 <article class:list={["work-card group", className]} style={`--tint:${color}`}>
   <a href={workHref(work)} class="block">
-    <div class="media card-media" data-vt={transitionName(work)}>
+    <div class="media card-media" data-vt={transitionName(work)} style={`aspect-ratio:${cover.width}/${cover.height}`}>
       <Image
         src={cover}
         alt={coverAlt}
@@ -38,16 +38,15 @@ const { title, headline, cover, coverAlt, disciplines, color } = work.data;
 </article>
 
 <style>
+  /* La imagen se ve entera, con su proporción, y el color del caso asoma como sombra a la derecha y abajo. */
   .card-media {
-    aspect-ratio: 4 / 3;
     border-radius: var(--radius);
-    background: var(--tint);
+    margin: 0 0.6rem 0.6rem 0;
+    box-shadow: 0.6rem 0.6rem 0 0 var(--tint);
   }
 
-  /* La imagen se ve entera sobre el color del caso, sin recortes en ningún ancho. */
   .card-media > :global(img) {
-    object-fit: contain;
-    padding: 6%;
+    border-radius: inherit;
   }
 
   .card-title {

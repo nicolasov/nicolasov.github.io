@@ -1,0 +1,77 @@
+---
+import { siteConfig } from "@/config/site";
+import { cv } from "@/data/cv";
+import { getLang, localize, t } from "@/i18n/ui";
+import BaseLayout from "@/layouts/BaseLayout.astro";
+import { outbound } from "@/lib/links";
+
+const lang = getLang(Astro.url);
+const text = t(lang);
+const data = cv[lang];
+const linkedin = siteConfig.socials.find((social) => social.label === "LinkedIn")?.href;
+---
+
+<BaseLayout title={text.cvTitle} description={text.cvDescription}>
+  <section class="shell pt-[calc(var(--header-h)+clamp(3rem,7vw,7rem))]">
+    <h1 class="display display-xl">
+      <span class="mask-line" style="--i:1"><span>{text.cvTitle}</span></span>
+    </h1>
+    <p class="rise mt-8 max-w-[44rem] text-[clamp(1.15rem,1rem+0.45vw,1.4rem)] text-ink-2" style="--i:2">{data.summary}</p>
+    {
+      linkedin && (
+        <p class="rise mt-6" style="--i:3">
+          <a href={linkedin} class="link-under font-medium" {...outbound(linkedin, "me noopener")}>
+            {text.cvLinkedin}
+          </a>
+        </p>
+      )
+    }
+  </section>
+
+  <section class="shell section grid gap-14 lg:grid-cols-12">
+    <div class="lg:col-span-8">
+      <h2 class="meta">{data.experienceTitle}</h2>
+      <ol class="mt-6 divide-y divide-current/15 border-y border-current/15">
+        {
+          data.experience.map((job) => (
+            <li class="reveal grid gap-1 py-6 sm:grid-cols-[1fr_auto] sm:gap-x-8">
+              <h3 class="text-xl font-semibold">{job.company}</h3>
+              <p class="meta sm:row-span-2 sm:text-right">{job.dates}</p>
+              <p class="text-ink-2">{job.roles}</p>
+              {job.text && <p class="mt-2 max-w-[40rem] text-ink-2 sm:col-span-2">{job.text}</p>}
+            </li>
+          ))
+        }
+      </ol>
+    </div>
+
+    <div class="grid content-start gap-12 lg:col-span-4">
+      <div>
+        <h2 class="meta">{data.skillsTitle}</h2>
+        <ul class="mt-6 grid gap-2.5">{data.skills.map((skill) => <li>{skill}</li>)}</ul>
+      </div>
+      <div>
+        <h2 class="meta">{data.educationTitle}</h2>
+        <ul class="mt-6 grid gap-5">
+          {
+            data.education.map((study) => (
+              <li>
+                <p class="font-semibold">{study.title}</p>
+                <p class="text-ink-2">
+                  {study.school} · {study.dates}
+                </p>
+              </li>
+            ))
+          }
+        </ul>
+      </div>
+      <div>
+        <h2 class="meta">{data.languagesTitle}</h2>
+        <ul class="mt-6 grid gap-2.5">{data.languages.map((language) => <li>{language}</li>)}</ul>
+      </div>
+      <p>
+        <a href={localize("/contact/", lang)} class="btn">{text.action}</a>
+      </p>
+    </div>
+  </section>
+</BaseLayout>
