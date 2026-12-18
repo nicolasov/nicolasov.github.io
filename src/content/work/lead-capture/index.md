@@ -7,12 +7,12 @@ sector: "[Rubro]"
 color: "#0F5C4A"
 ink: light
 cover: ./cover.jpg
-coverAlt: "Portada provisoria de Lead Capture"
+coverAlt: "Pantalla de ALFRED, el asistente de conversaciones"
 stills:
-  - src: ./still-1.jpg
-    alt: "Imagen provisoria 1 de Lead Capture"
-  - src: ./still-2.jpg
-    alt: "Imagen provisoria 2 de Lead Capture"
+  - src: ./cover.jpg
+    alt: "Pantalla de ALFRED, el asistente de conversaciones"
+  - src: ./cover.jpg
+    alt: "Pantalla de ALFRED, el asistente de conversaciones"
 order: 2
 ---
 
