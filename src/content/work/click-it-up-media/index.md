@@ -17,7 +17,7 @@ order: 3
 
 ## Alcance
 
-Diseño, desarrollo y puesta en línea.
+Diseño y desarrollo del sitio web.
 
 ## Herramientas
 

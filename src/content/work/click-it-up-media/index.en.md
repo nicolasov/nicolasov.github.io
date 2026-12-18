@@ -5,7 +5,7 @@ summary: "A custom website for Click It Up Media, lightweight and built to prese
 
 ## Scope
 
-Design, development and launch.
+Website design and development.
 
 ## Tools
 
