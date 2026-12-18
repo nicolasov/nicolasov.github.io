@@ -41,6 +41,13 @@ const { title, headline, cover, coverAlt, disciplines, color } = work.data;
   .card-media {
     aspect-ratio: 4 / 3;
     border-radius: var(--radius);
+    background: var(--tint);
+  }
+
+  /* La imagen se ve entera sobre el color del caso, sin recortes en ningún ancho. */
+  .card-media > :global(img) {
+    object-fit: contain;
+    padding: 6%;
   }
 
   .card-title {

@@ -16,10 +16,14 @@ stills:
 order: 2
 ---
 
+## El proyecto
+
+Buscar clientes para servicios digitales lleva mucho trabajo manual: encontrar negocios, revisar su presencia en internet, anotar los datos y escribir cada mensaje. Esta herramienta busca negocios por rubro y ciudad, identifica cuáles no tienen sitio web o dependen solo de redes sociales y los suma a un registro comercial en Google Sheets. Para el primer contacto, prepara mensajes personalizados con IA.
+
 ## Alcance
 
 Concepto, diseño de producto y desarrollo.
 
 ## Herramientas
 
-Python · IA · WhatsApp
+Node.js · API de Google Places · Google Sheets · WhatsApp · IA

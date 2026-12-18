@@ -16,10 +16,14 @@ stills:
 order: 1
 ---
 
+## El proyecto
+
+Una tienda que vende en Mercado Libre y en su propio sitio necesitaba mantener precios y stock al día sin cargarlos a mano en cada lugar. ML Sync usa una planilla como única referencia y todos los días actualiza las publicaciones de Mercado Libre y el catálogo del sitio. Además, marca los productos vendidos, completa los atributos de las publicaciones con ayuda de IA y avisa por WhatsApp cuando una publicación está por vencer.
+
 ## Alcance
 
 Concepto, diseño y desarrollo. En producción.
 
 ## Herramientas
 
-Python · API de Mercado Libre · Google Sheets · IA
+Python · Next.js · Google Sheets · API de Mercado Libre · Cloudinary · WhatsApp · IA

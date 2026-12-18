@@ -15,10 +15,14 @@ stills:
 order: 3
 ---
 
+## El proyecto
+
+Sitio institucional para Click It Up Media. Se priorizó una carga rápida y una presentación cuidada de su trabajo visual, adaptada a celulares y computadoras.
+
 ## Alcance
 
 Diseño y desarrollo del sitio web.
 
 ## Herramientas
 
-HTML · CSS · JavaScript
+HTML · CSS · JavaScript · Netlify
