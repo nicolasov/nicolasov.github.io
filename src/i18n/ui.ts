@@ -8,7 +8,7 @@ export const ui = {
   es: {
     htmlLang: "es",
     ogLocale: "es_AR",
-    role: "AI Automation Consultant | AI Agents & Websites • UX/UI & Art Director — 20+ Years",
+    role: "AI Automation Consultant | AI Agents & Websites\nUX/UI & Art Director",
     title: "Nicolás Oliva Vélez — Portfolio",
     description: "Portfolio personal de Nicolás Oliva Vélez: trabajos, casos y contacto.",
     intro: "La IA me da velocidad y alcance. Mis más de 20 años de profesión, criterio y estética.",
@@ -44,7 +44,7 @@ export const ui = {
   en: {
     htmlLang: "en",
     ogLocale: "en_US",
-    role: "AI Automation Consultant | AI Agents & Websites • UX/UI & Art Director — 20+ Years",
+    role: "AI Automation Consultant | AI Agents & Websites\nUX/UI & Art Director",
     title: "Nicolás Oliva Vélez — Portfolio",
     description: "Personal portfolio of Nicolás Oliva Vélez: work, case studies and contact.",
     intro: "AI gives me speed and reach. My 20+ years in the profession, judgment and aesthetics.",
