@@ -1,17 +1,13 @@
 ---
-headline: "[One-line case subtitle]"
-summary: "[Case summary: what it was, who it was for and what you did. Between 40 and 240 characters.]"
-sector: "[Sector]"
+headline: "Campaigns and videos for major brands"
+summary: "Campaigns, pieces and case videos for brands in Argentina and Brazil, made at the Logan agency, with versions in Spanish, English and Portuguese."
+sector: "Advertising"
 ---
-
-## The problem
-
-[What needed solving and why it mattered.]
-
-## The idea
-
-[The decision that shaped the work.]
 
 ## What I did
 
-[Deliverables, tools and your role.]
+Art direction, design and case videos for brands such as Sadia and Hermes Pardini.
+
+## Tools
+
+After Effects · Photoshop · Illustrator

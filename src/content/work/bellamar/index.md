@@ -1,9 +1,9 @@
 ---
 title: Bellamar
-headline: "[Bajada del caso en una línea]"
-summary: "[Resumen del caso: qué era, para quién y qué hiciste. Entre 40 y 240 caracteres.]"
+headline: "Identidad para una veterinaria de barrio"
+summary: "Logo e identidad para Bellamar, veterinaria con atención clínica y pet shop. Un perro y un gato dentro de un corazón, unidos por un estetoscopio."
 disciplines: [branding]
-sector: "[Rubro]"
+sector: "Veterinaria y pet shop"
 color: "#DFC8E6"
 ink: dark
 cover: ./cover.jpg
@@ -16,14 +16,10 @@ stills:
 order: 5
 ---
 
-## El problema
-
-[Qué había que resolver y por qué importaba.]
-
-## La idea
-
-[La decisión que ordenó el trabajo.]
-
 ## Lo que hice
 
-[Entregables, herramientas y tu rol.]
+Logo, paleta y aplicaciones de la marca.
+
+## Herramientas
+
+Illustrator · Photoshop

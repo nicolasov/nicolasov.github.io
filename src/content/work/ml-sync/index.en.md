@@ -1,17 +1,13 @@
 ---
-headline: "[One-line case subtitle]"
-summary: "[Case summary: what it was, who it was for and what you did. Between 40 and 240 characters.]"
-sector: "[Sector]"
+headline: "Mercado Libre up to date, with no manual work"
+summary: "A tool that keeps a Mercado Libre store's products and prices in sync with its spreadsheet and website, and warns when a listing is about to expire."
+sector: "E-commerce"
 ---
-
-## The problem
-
-[What needed solving and why it mattered.]
-
-## The idea
-
-[The decision that shaped the work.]
 
 ## What I did
 
-[Deliverables, tools and your role.]
+The idea, the design and the development. It runs in real use today.
+
+## Tools
+
+Python · Mercado Libre API · Google Sheets · AI

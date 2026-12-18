@@ -27,7 +27,7 @@ const [paired, ...wide] = data.stills;
 
 const facts = [
   { label: text.factProject, value: data.title },
-  { label: text.factSector, value: data.sector },
+  ...(data.sector ? [{ label: text.factSector, value: data.sector }] : []),
   ...(data.location ? [{ label: text.factLocation, value: data.location }] : []),
   { label: text.factDisciplines, value: data.disciplines.map((key) => disciplineLabel(key, lang)).join(", ") },
 ];

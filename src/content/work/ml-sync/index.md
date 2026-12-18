@@ -1,9 +1,9 @@
 ---
 title: ML Sync
-headline: "[Bajada del caso en una línea]"
-summary: "[Resumen del caso: qué era, para quién y qué hiciste. Entre 40 y 240 caracteres.]"
+headline: "Mercado Libre al día, sin cargar nada a mano"
+summary: "Una herramienta que mantiene sincronizados los productos y precios de una tienda de Mercado Libre con su planilla y su web, y avisa cuando una publicación está por vencer."
 disciplines: [product, automation]
-sector: "[Rubro]"
+sector: "Comercio electrónico"
 color: "#1B2FD0"
 ink: light
 cover: ./cover.jpg
@@ -16,14 +16,10 @@ stills:
 order: 1
 ---
 
-## El problema
-
-[Qué había que resolver y por qué importaba.]
-
-## La idea
-
-[La decisión que ordenó el trabajo.]
-
 ## Lo que hice
 
-[Entregables, herramientas y tu rol.]
+La idea, el diseño y el desarrollo. Hoy funciona en uso real.
+
+## Herramientas
+
+Python · API de Mercado Libre · Google Sheets · IA

@@ -1,9 +1,9 @@
 ---
 title: Logan
-headline: "[Bajada del caso en una línea]"
-summary: "[Resumen del caso: qué era, para quién y qué hiciste. Entre 40 y 240 caracteres.]"
+headline: "Campañas y videos para grandes marcas"
+summary: "Campañas, piezas y videos de caso para marcas de Argentina y Brasil, realizados en la agencia Logan, con versiones en español, inglés y portugués."
 disciplines: [branding]
-sector: "[Rubro]"
+sector: "Publicidad"
 color: "#E0CFB0"
 ink: dark
 cover: ./cover.jpg
@@ -16,14 +16,10 @@ stills:
 order: 6
 ---
 
-## El problema
-
-[Qué había que resolver y por qué importaba.]
-
-## La idea
-
-[La decisión que ordenó el trabajo.]
-
 ## Lo que hice
 
-[Entregables, herramientas y tu rol.]
+Dirección de arte, diseño y videos de caso para marcas como Sadia y Hermes Pardini.
+
+## Herramientas
+
+After Effects · Photoshop · Illustrator

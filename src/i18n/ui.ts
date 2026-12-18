@@ -27,7 +27,7 @@ export const ui = {
     contactDescription: "Escribile a Nicolás Oliva Vélez.",
     allWork: "Todos los trabajos",
     factProject: "Proyecto",
-    factSector: "Rubro",
+    factSector: "Sector",
     factLocation: "Lugar",
     factDisciplines: "Disciplinas",
     visitSite: "Ver el sitio",

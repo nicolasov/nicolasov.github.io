@@ -1,9 +1,9 @@
 ---
 title: Lead Capture
-headline: "[Bajada del caso en una línea]"
-summary: "[Resumen del caso: qué era, para quién y qué hiciste. Entre 40 y 240 caracteres.]"
+headline: "De «posible cliente» a «propuesta lista»"
+summary: "Una plataforma de prospección con IA. ALFRED, su asistente, ordena los contactos y prepara el primer mensaje; la persona siempre decide y envía."
 disciplines: [product, automation]
-sector: "[Rubro]"
+sector: "Ventas y prospección"
 color: "#0F5C4A"
 ink: light
 cover: ./cover.jpg
@@ -16,14 +16,10 @@ stills:
 order: 2
 ---
 
-## El problema
-
-[Qué había que resolver y por qué importaba.]
-
-## La idea
-
-[La decisión que ordenó el trabajo.]
-
 ## Lo que hice
 
-[Entregables, herramientas y tu rol.]
+Producto, interfaz y desarrollo. Es una herramienta propia en uso.
+
+## Herramientas
+
+Python · IA · WhatsApp · Extensión de Chrome

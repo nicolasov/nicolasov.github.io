@@ -1,9 +1,8 @@
 ---
 title: Click It Up Media
-headline: "[Bajada del caso en una línea]"
-summary: "[Resumen del caso: qué era, para quién y qué hiciste. Entre 40 y 240 caracteres.]"
+headline: "Un sitio a medida, liviano y visual"
+summary: "Diseño y desarrollo del sitio de Click It Up Media: liviano, rápido y pensado para mostrar su trabajo con buenas imágenes."
 disciplines: [web]
-sector: "[Rubro]"
 color: "#F5C518"
 ink: dark
 cover: ./cover.jpg
@@ -16,14 +15,10 @@ stills:
 order: 3
 ---
 
-## El problema
-
-[Qué había que resolver y por qué importaba.]
-
-## La idea
-
-[La decisión que ordenó el trabajo.]
-
 ## Lo que hice
 
-[Entregables, herramientas y tu rol.]
+Diseño, desarrollo y publicación del sitio.
+
+## Herramientas
+
+HTML · CSS · JavaScript

@@ -1,9 +1,9 @@
 ---
 title: Vivi Vegan
-headline: "[Bajada del caso en una línea]"
-summary: "[Resumen del caso: qué era, para quién y qué hiciste. Entre 40 y 240 caracteres.]"
+headline: "Una marca vegana con personajes propios"
+summary: "Identidad y comunicación para una marca de comida vegana: logo, una familia de personajes, stickers y piezas para redes."
 disciplines: [branding]
-sector: "[Rubro]"
+sector: "Gastronomía"
 color: "#E4572E"
 ink: dark
 cover: ./cover.jpg
@@ -16,14 +16,10 @@ stills:
 order: 4
 ---
 
-## El problema
-
-[Qué había que resolver y por qué importaba.]
-
-## La idea
-
-[La decisión que ordenó el trabajo.]
-
 ## Lo que hice
 
-[Entregables, herramientas y tu rol.]
+Logo, paleta y una familia de personajes. Plancha de stickers para imprimir y contenidos para redes, como la serie «¿Qué es el veganismo?» y los menús.
+
+## Herramientas
+
+Illustrator · Photoshop + IA

@@ -19,7 +19,7 @@ const work = defineCollection({
       headline: z.string().max(60),
       summary: z.string().min(40).max(240),
       disciplines: z.array(z.enum(disciplineKeys)).min(1),
-      sector: z.string(),
+      sector: z.string().optional(),
       year: z.number().int().optional(),
       location: z.string().optional(),
       /** El color propio del caso. */

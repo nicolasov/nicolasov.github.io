@@ -1,17 +1,13 @@
 ---
-headline: "[One-line case subtitle]"
-summary: "[Case summary: what it was, who it was for and what you did. Between 40 and 240 characters.]"
-sector: "[Sector]"
+headline: "From “potential client” to “proposal ready”"
+summary: "An AI prospecting platform. ALFRED, its assistant, organizes contacts and drafts the first message; a person always decides and sends."
+sector: "Sales and prospecting"
 ---
-
-## The problem
-
-[What needed solving and why it mattered.]
-
-## The idea
-
-[The decision that shaped the work.]
 
 ## What I did
 
-[Deliverables, tools and your role.]
+Product, interface and development. An in-house tool in active use.
+
+## Tools
+
+Python · AI · WhatsApp · Chrome extension

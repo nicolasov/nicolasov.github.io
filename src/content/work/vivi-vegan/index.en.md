@@ -1,17 +1,13 @@
 ---
-headline: "[One-line case subtitle]"
-summary: "[Case summary: what it was, who it was for and what you did. Between 40 and 240 characters.]"
-sector: "[Sector]"
+headline: "A vegan brand with its own characters"
+summary: "Identity and communication for a vegan food brand: logo, a family of characters, stickers and social media pieces."
+sector: "Food"
 ---
-
-## The problem
-
-[What needed solving and why it mattered.]
-
-## The idea
-
-[The decision that shaped the work.]
 
 ## What I did
 
-[Deliverables, tools and your role.]
+Logo, palette and a family of characters. A printable sticker sheet and social media content, such as the “What is veganism?” series and the menus.
+
+## Tools
+
+Illustrator · Photoshop + AI
