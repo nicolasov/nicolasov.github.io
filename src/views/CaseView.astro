@@ -1,4 +1,5 @@
 ---
+import { inkFor } from "../lib/contrast";
 import { render } from "astro:content";
 import { Image, getImage } from "astro:assets";
 import Icon from "@/components/ui/Icon.astro";
@@ -20,8 +21,9 @@ const lang = item.lang;
 const text = t(lang);
 const { Content } = await render(item.body);
 const data = item.data;
-const ink = data.ink === "light" ? "ink-light" : "ink-dark";
-const nextInk = next.data.ink === "light" ? "ink-light" : "ink-dark";
+const inkTone = inkFor(data.color);
+const ink = inkTone === "light" ? "ink-light" : "ink-dark";
+const nextInk = inkFor(next.data.color) === "light" ? "ink-light" : "ink-dark";
 const share = await getImage({ src: data.cover, width: 1200 });
 const [paired, ...wide] = data.stills;
 
@@ -39,7 +41,7 @@ const facts = [
   image={data.cover}
   imageAlt={data.coverAlt}
   structuredData={workSchema(item, share.src)}
-  headerTone={data.ink === "light" ? "dark" : "light"}
+  headerTone={inkTone === "light" ? "dark" : "light"}
   headerSurface={data.color}
 >
   <header class:list={["on-tint case-head", ink]} style={`--tint:${data.color}`}>

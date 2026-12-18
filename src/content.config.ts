@@ -25,7 +25,8 @@ const work = defineCollection({
       /** El color propio del caso. */
       color: hex,
       /** El texto sobre `color`: claro u oscuro. */
-      ink: z.enum(["light", "dark"]).default("light"),
+      /** Ya no se usa: el texto se elige solo según el contraste con el color. */
+      ink: z.enum(["light", "dark"]).optional(),
       cover: image(),
       coverAlt: z.string(),
       stills: z.array(z.object({ src: image(), alt: z.string() })).default([]),
