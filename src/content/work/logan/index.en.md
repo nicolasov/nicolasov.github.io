@@ -6,7 +6,7 @@ sector: "Advertising"
 
 ## Scope
 
-Art direction and design. Direction and editing of case videos in Spanish, English and Portuguese for Sadia and Hermes Pardini.
+Art direction and design. Direction and editing of case videos for Sadia and Hermes Pardini.
 
 ## Tools
 

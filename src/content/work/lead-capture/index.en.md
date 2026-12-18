@@ -1,6 +1,6 @@
 ---
 headline: "AI-assisted sales prospecting"
-summary: "A platform to organize prospects and prepare the first contact. Its assistant, ALFRED, suggests the messages; sending is always manual."
+summary: "A platform to organize sales prospecting and prepare the first contact with each client."
 sector: "Sales"
 ---
 

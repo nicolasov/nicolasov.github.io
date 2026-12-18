@@ -18,7 +18,7 @@ order: 6
 
 ## Alcance
 
-Dirección de arte y diseño. Dirección y edición de videos de caso en español, inglés y portugués para Sadia y Hermes Pardini.
+Dirección de arte y diseño. Dirección y edición de videos de caso para Sadia y Hermes Pardini.
 
 ## Herramientas
 
