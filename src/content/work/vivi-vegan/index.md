@@ -4,7 +4,6 @@ headline: "[Bajada del caso en una línea]"
 summary: "[Resumen del caso: qué era, para quién y qué hiciste. Entre 40 y 240 caracteres.]"
 disciplines: [branding]
 sector: "[Rubro]"
-year: 2023
 color: "#E4572E"
 ink: dark
 cover: ./cover.jpg

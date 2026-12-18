@@ -38,7 +38,7 @@ export const workSchema = (work: Work, image: string) => ({
       name: `${work.data.title}: ${work.data.headline}`,
       description: work.data.summary,
       image: absolute(image),
-      dateCreated: String(work.data.year),
+      ...(work.data.year ? { dateCreated: String(work.data.year) } : {}),
       url: absolute(workHref(work)),
       inLanguage: t(work.lang).htmlLang,
       creator: { "@id": absolute("/#person") },
