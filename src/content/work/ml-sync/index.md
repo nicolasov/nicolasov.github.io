@@ -7,12 +7,12 @@ sector: "Comercio electrónico"
 color: "#1B2FD0"
 ink: light
 cover: ./cover.jpg
-coverAlt: "Publicaciones en Mercado Libre sincronizadas por ML Sync"
+coverAlt: "Planilla de productos en una laptop y la tienda de Mercado Libre en un celular"
 stills:
   - src: ./cover.jpg
-    alt: "Publicaciones en Mercado Libre sincronizadas por ML Sync"
+    alt: "Planilla de productos en una laptop y la tienda de Mercado Libre en un celular"
   - src: ./cover.jpg
-    alt: "Publicaciones en Mercado Libre sincronizadas por ML Sync"
+    alt: "Planilla de productos en una laptop y la tienda de Mercado Libre en un celular"
 order: 1
 ---
 
