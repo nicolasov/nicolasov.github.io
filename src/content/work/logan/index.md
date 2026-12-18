@@ -1,7 +1,7 @@
 ---
 title: Logan
-headline: "Campañas y videos para grandes marcas"
-summary: "Campañas, piezas y videos de caso para marcas de Argentina y Brasil, realizados en la agencia Logan, con versiones en español, inglés y portugués."
+headline: "Dirección de arte en agencia"
+summary: "Campañas, piezas gráficas y videos de caso para marcas de Argentina y Brasil, desarrollados en la agencia Logan."
 disciplines: [branding]
 sector: "Publicidad"
 color: "#E0CFB0"
@@ -16,9 +16,9 @@ stills:
 order: 6
 ---
 
-## Lo que hice
+## Alcance
 
-Dirección de arte, diseño y videos de caso para marcas como Sadia y Hermes Pardini.
+Dirección de arte y diseño. Videos de caso en español, inglés y portugués para Sadia y Hermes Pardini.
 
 ## Herramientas
 

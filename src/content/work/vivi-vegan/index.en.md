@@ -1,13 +1,13 @@
 ---
-headline: "A vegan brand with its own characters"
-summary: "Identity and communication for a vegan food brand: logo, a family of characters, stickers and social media pieces."
+headline: "Brand identity and communication"
+summary: "Visual identity for a vegan food brand: logo, character system, printed pieces and social media content."
 sector: "Food"
 ---
 
-## What I did
+## Scope
 
-Logo, palette and a family of characters. A printable sticker sheet and social media content, such as the “What is veganism?” series and the menus.
+Logo and color palette, character system, sticker sheet and social media pieces.
 
 ## Tools
 
-Illustrator · Photoshop + AI
+Illustrator · Photoshop · AI

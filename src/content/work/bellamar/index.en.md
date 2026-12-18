@@ -1,13 +1,13 @@
 ---
-headline: "Identity for a neighborhood vet"
-summary: "Logo and identity for Bellamar, a vet clinic and pet shop. A dog and a cat inside a heart, joined by a stethoscope."
-sector: "Veterinary and pet shop"
+headline: "Brand identity"
+summary: "Visual identity for Bellamar, a veterinary clinic and pet shop."
+sector: "Veterinary"
 ---
 
-## What I did
+## Scope
 
-Logo, palette and brand applications.
+Logo and color palette.
 
 ## Tools
 
-Illustrator · Photoshop
+Illustrator

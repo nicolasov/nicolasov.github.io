@@ -1,12 +1,12 @@
 ---
-headline: "Mercado Libre up to date, with no manual work"
-summary: "A tool that keeps a Mercado Libre store's products and prices in sync with its spreadsheet and website, and warns when a listing is about to expire."
+headline: "Catalog sync with Mercado Libre"
+summary: "A tool that keeps products and prices in sync across a management spreadsheet, Mercado Libre and the store's website, and flags listings about to expire."
 sector: "E-commerce"
 ---
 
-## What I did
+## Scope
 
-The idea, the design and the development. It runs in real use today.
+Concept, design and development. In production.
 
 ## Tools
 

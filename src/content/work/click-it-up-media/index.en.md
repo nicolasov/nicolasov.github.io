@@ -1,11 +1,11 @@
 ---
-headline: "A custom, light and visual website"
-summary: "Design and development of the Click It Up Media website: light, fast and built to show its work with great images."
+headline: "Website design and development"
+summary: "A custom website for Click It Up Media, lightweight and built to present its work with high-quality images."
 ---
 
-## What I did
+## Scope
 
-Design, development and launch of the website.
+Design, development and launch.
 
 ## Tools
 

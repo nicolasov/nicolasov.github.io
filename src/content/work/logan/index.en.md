@@ -1,12 +1,12 @@
 ---
-headline: "Campaigns and videos for major brands"
-summary: "Campaigns, pieces and case videos for brands in Argentina and Brazil, made at the Logan agency, with versions in Spanish, English and Portuguese."
+headline: "Agency art direction"
+summary: "Campaigns, graphic pieces and case videos for brands in Argentina and Brazil, developed at the Logan agency."
 sector: "Advertising"
 ---
 
-## What I did
+## Scope
 
-Art direction, design and case videos for brands such as Sadia and Hermes Pardini.
+Art direction and design. Case videos in Spanish, English and Portuguese for Sadia and Hermes Pardini.
 
 ## Tools
 

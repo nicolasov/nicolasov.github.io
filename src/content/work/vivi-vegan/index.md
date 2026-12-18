@@ -1,7 +1,7 @@
 ---
 title: Vivi Vegan
-headline: "Una marca vegana con personajes propios"
-summary: "Identidad y comunicación para una marca de comida vegana: logo, una familia de personajes, stickers y piezas para redes."
+headline: "Identidad de marca y comunicación"
+summary: "Identidad visual para una marca de comida vegana: logo, sistema de personajes, piezas impresas y contenido para redes sociales."
 disciplines: [branding]
 sector: "Gastronomía"
 color: "#E4572E"
@@ -16,10 +16,10 @@ stills:
 order: 4
 ---
 
-## Lo que hice
+## Alcance
 
-Logo, paleta y una familia de personajes. Plancha de stickers para imprimir y contenidos para redes, como la serie «¿Qué es el veganismo?» y los menús.
+Logo y paleta de color, sistema de personajes, plancha de stickers y piezas para redes sociales.
 
 ## Herramientas
 
-Illustrator · Photoshop + IA
+Illustrator · Photoshop · IA

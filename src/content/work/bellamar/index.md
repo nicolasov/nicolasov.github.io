@@ -1,9 +1,9 @@
 ---
 title: Bellamar
-headline: "Identidad para una veterinaria de barrio"
-summary: "Logo e identidad para Bellamar, veterinaria con atención clínica y pet shop. Un perro y un gato dentro de un corazón, unidos por un estetoscopio."
+headline: "Identidad de marca"
+summary: "Identidad visual para Bellamar, veterinaria con atención clínica y pet shop."
 disciplines: [branding]
-sector: "Veterinaria y pet shop"
+sector: "Veterinaria"
 color: "#DFC8E6"
 ink: dark
 cover: ./cover.jpg
@@ -16,10 +16,10 @@ stills:
 order: 5
 ---
 
-## Lo que hice
+## Alcance
 
-Logo, paleta y aplicaciones de la marca.
+Logo y paleta de color.
 
 ## Herramientas
 
-Illustrator · Photoshop
+Illustrator

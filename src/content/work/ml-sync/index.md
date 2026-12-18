@@ -1,7 +1,7 @@
 ---
 title: ML Sync
-headline: "Mercado Libre al día, sin cargar nada a mano"
-summary: "Una herramienta que mantiene sincronizados los productos y precios de una tienda de Mercado Libre con su planilla y su web, y avisa cuando una publicación está por vencer."
+headline: "Sincronización de catálogo con Mercado Libre"
+summary: "Herramienta que sincroniza productos y precios entre una planilla de gestión, Mercado Libre y el sitio web de la tienda, y avisa cuando una publicación está por vencer."
 disciplines: [product, automation]
 sector: "Comercio electrónico"
 color: "#1B2FD0"
@@ -16,9 +16,9 @@ stills:
 order: 1
 ---
 
-## Lo que hice
+## Alcance
 
-La idea, el diseño y el desarrollo. Hoy funciona en uso real.
+Concepto, diseño y desarrollo. En producción.
 
 ## Herramientas
 

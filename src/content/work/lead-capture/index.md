@@ -1,9 +1,9 @@
 ---
 title: Lead Capture
-headline: "De «posible cliente» a «propuesta lista»"
-summary: "Una plataforma de prospección con IA. ALFRED, su asistente, ordena los contactos y prepara el primer mensaje; la persona siempre decide y envía."
+headline: "Prospección comercial asistida por IA"
+summary: "Plataforma para organizar posibles clientes y preparar el primer contacto. Su asistente, ALFRED, sugiere los mensajes; el envío siempre es manual."
 disciplines: [product, automation]
-sector: "Ventas y prospección"
+sector: "Ventas"
 color: "#0F5C4A"
 ink: light
 cover: ./cover.jpg
@@ -16,10 +16,10 @@ stills:
 order: 2
 ---
 
-## Lo que hice
+## Alcance
 
-Producto, interfaz y desarrollo. Es una herramienta propia en uso.
+Concepto, diseño de producto y desarrollo.
 
 ## Herramientas
 
-Python · IA · WhatsApp · Extensión de Chrome
+Python · IA · WhatsApp
