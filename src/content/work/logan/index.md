@@ -13,7 +13,7 @@ stills:
     alt: "Cuadernos con la identidad de Logan"
   - src: ./cover.jpg
     alt: "Cuadernos con la identidad de Logan"
-order: 6
+order: 7
 ---
 
 ## Alcance

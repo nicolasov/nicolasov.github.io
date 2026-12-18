@@ -13,7 +13,7 @@ stills:
     alt: "Logo de Bellamar"
   - src: ./cover.jpg
     alt: "Logo de Bellamar"
-order: 5
+order: 6
 ---
 
 ## Alcance

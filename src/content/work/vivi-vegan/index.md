@@ -13,7 +13,7 @@ stills:
     alt: "Pieza para redes de Vivi Vegan"
   - src: ./cover.jpg
     alt: "Pieza para redes de Vivi Vegan"
-order: 4
+order: 5
 ---
 
 ## Alcance

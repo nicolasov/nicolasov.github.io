@@ -12,7 +12,7 @@ stills:
     alt: "Sitio web de Click It Up Media"
   - src: ./cover.jpg
     alt: "Sitio web de Click It Up Media"
-order: 3
+order: 4
 ---
 
 ## El proyecto
