@@ -4,7 +4,7 @@ headline: "[Bajada del caso en una línea]"
 summary: "[Resumen del caso: qué era, para quién y qué hiciste. Entre 40 y 240 caracteres.]"
 disciplines: [branding]
 sector: "[Rubro]"
-color: "#E8D2B4"
+color: "#E0CFB0"
 ink: dark
 cover: ./cover.jpg
 coverAlt: "Cuadernos con la identidad de Logan"
