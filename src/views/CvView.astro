@@ -1,7 +1,9 @@
 ---
+import { Image } from "astro:assets";
+import portrait from "@/assets/portrait.jpg";
 import { siteConfig } from "@/config/site";
 import { cv } from "@/data/cv";
-import { getLang, localize, t } from "@/i18n/ui";
+import { getLang, t } from "@/i18n/ui";
 import BaseLayout from "@/layouts/BaseLayout.astro";
 import { outbound } from "@/lib/links";
 
@@ -12,46 +14,46 @@ const linkedin = siteConfig.socials.find((social) => social.label === "LinkedIn"
 ---
 
 <BaseLayout title={text.cvTitle} description={text.cvDescription}>
-  <section class="shell pt-[calc(var(--header-h)+clamp(3rem,7vw,7rem))]">
-    <h1 class="display display-xl">
-      <span class="mask-line" style="--i:1"><span>{text.cvTitle}</span></span>
-    </h1>
-    <p class="rise mt-8 max-w-[44rem] text-[clamp(1.15rem,1rem+0.45vw,1.4rem)] text-ink-2" style="--i:2">{data.summary}</p>
-    {
-      linkedin && (
-        <p class="rise mt-6" style="--i:3">
-          <a href={linkedin} class="link-under font-medium" {...outbound(linkedin, "me noopener")}>
-            {text.cvLinkedin}
-          </a>
-        </p>
-      )
-    }
+  <section class="shell grid items-center gap-10 pt-[calc(var(--header-h)+clamp(3rem,7vw,7rem))] lg:grid-cols-12">
+    <div class="lg:col-span-8">
+      <h1 class="display display-xl">
+        <span class="mask-line" style="--i:1"><span>{text.cvTitle}</span></span>
+      </h1>
+      <p class="rise mt-8 max-w-[44rem] text-[clamp(1.15rem,1rem+0.45vw,1.4rem)] text-ink-2" style="--i:2">{data.summary}</p>
+      {
+        linkedin && (
+          <p class="rise mt-6" style="--i:3">
+            <a href={linkedin} class="link-under font-medium" {...outbound(linkedin, "me noopener")}>
+              {text.cvLinkedin}
+            </a>
+          </p>
+        )
+      }
+    </div>
+    <div class="rise order-first lg:order-none lg:col-span-4 lg:justify-self-end" style="--i:2">
+      <Image src={portrait} alt={siteConfig.name} width={640} height={640} class="cv-photo" loading="eager" />
+    </div>
   </section>
 
   <section class="shell section grid gap-14 lg:grid-cols-12">
-    <div class="lg:col-span-8">
-      <h2 class="meta">{data.experienceTitle}</h2>
-      <ol class="mt-6 divide-y divide-current/15 border-y border-current/15">
-        {
-          data.experience.map((job) => (
-            <li class="reveal grid gap-1 py-6 sm:grid-cols-[1fr_auto] sm:gap-x-8">
-              <h3 class="text-xl font-semibold">{job.company}</h3>
-              <p class="meta sm:row-span-2 sm:text-right">{job.dates}</p>
-              <p class="text-ink-2">{job.roles}</p>
-              {job.text && <p class="mt-2 max-w-[40rem] text-ink-2 sm:col-span-2">{job.text}</p>}
-            </li>
-          ))
-        }
-      </ol>
-    </div>
-
-    <div class="grid content-start gap-12 lg:col-span-4">
+    <div class="grid content-start gap-14 lg:col-span-8">
       <div>
-        <h2 class="meta">{data.skillsTitle}</h2>
-        <ul class="mt-6 grid gap-2.5">{data.skills.map((skill) => <li>{skill}</li>)}</ul>
+        <h2 class="cv-title">{data.experienceTitle}</h2>
+        <ol class="mt-6 divide-y divide-current/15 border-y border-current/15">
+          {
+            data.experience.map((job) => (
+              <li class="reveal grid gap-1 py-6 sm:grid-cols-[1fr_auto] sm:gap-x-8">
+                <h3 class="text-xl font-semibold">{job.company}</h3>
+                <p class="meta sm:row-span-2 sm:text-right">{job.dates}</p>
+                <p class="text-ink-2">{job.roles}</p>
+                {job.text && <p class="mt-2 max-w-[40rem] text-ink-2 sm:col-span-2">{job.text}</p>}
+              </li>
+            ))
+          }
+        </ol>
       </div>
       <div>
-        <h2 class="meta">{data.educationTitle}</h2>
+        <h2 class="cv-title">{data.educationTitle}</h2>
         <ul class="mt-6 grid gap-5">
           {
             data.education.map((study) => (
@@ -65,13 +67,50 @@ const linkedin = siteConfig.socials.find((social) => social.label === "LinkedIn"
           }
         </ul>
       </div>
+    </div>
+
+    <div class="grid content-start gap-12 lg:col-span-4">
       <div>
-        <h2 class="meta">{data.languagesTitle}</h2>
-        <ul class="mt-6 grid gap-2.5">{data.languages.map((language) => <li>{language}</li>)}</ul>
+        <h2 class="cv-title">{data.skillsTitle}</h2>
+        <ul class="cv-bullets mt-5 text-[0.95rem]">{data.skills.map((skill) => <li>{skill}</li>)}</ul>
       </div>
-      <p>
-        <a href={localize("/contact/", lang)} class="btn">{text.action}</a>
-      </p>
+      <div>
+        <h2 class="cv-title">{data.languagesTitle}</h2>
+        <ul class="cv-bullets mt-5 text-[0.95rem]">{data.languages.map((language) => <li>{language}</li>)}</ul>
+      </div>
+      <div>
+        <h2 class="cv-title">{data.toolsTitle}</h2>
+        <p class="mt-5 text-[0.95rem] leading-relaxed text-ink-2">{data.tools.join(" · ")}</p>
+      </div>
     </div>
   </section>
 </BaseLayout>
+
+<style>
+  .cv-photo {
+    width: min(18rem, 60vw);
+    aspect-ratio: 1;
+    border-radius: 999px;
+    object-fit: cover;
+  }
+
+  /* Títulos de sección con el color de acento del sitio. */
+  .cv-title {
+    font-family: var(--font-display);
+    font-weight: 800;
+    font-size: 1.35rem;
+    letter-spacing: -0.03em;
+    color: var(--signal);
+  }
+
+  .cv-bullets {
+    display: grid;
+    gap: 0.5rem;
+    padding-left: 1.1rem;
+    list-style: disc;
+  }
+
+  .cv-bullets li::marker {
+    color: var(--signal);
+  }
+</style>

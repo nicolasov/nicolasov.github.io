@@ -1,7 +1,6 @@
 ---
 import WorkCard from "@/components/work/WorkCard.astro";
 import BaseLayout from "@/layouts/BaseLayout.astro";
-import { noOrphan } from "@/lib/format";
 import { getLang, t } from "@/i18n/ui";
 import { getWork } from "@/lib/work";
 import { recommendations } from "@/data/recommendations";
@@ -9,12 +8,19 @@ import { recommendations } from "@/data/recommendations";
 const lang = getLang(Astro.url);
 const text = t(lang);
 const work = await getWork(lang);
+const introWords = text.intro.split(" ");
 ---
 
 <BaseLayout>
   <section class="shell pt-[calc(var(--header-h)+clamp(3rem,7vw,7rem))]">
-    <h1 class="display display-xl max-w-[16ch]">
-      <span class="mask-line" style="--i:1"><span>{noOrphan(text.intro)}</span></span>
+    <h1 class="display display-xl intro max-w-[16ch]" aria-label={text.intro}>
+      {
+        introWords.map((word, i) => (
+          <span class:list={["intro-word", { "intro-end": i >= introWords.length - 3 }]} style={`--w:${i}`} aria-hidden="true">
+            {word}
+          </span>
+        ))
+      }
     </h1>
   </section>
 
@@ -33,7 +39,7 @@ const work = await getWork(lang);
   {
     recommendations.length > 0 && (
       <section id="recommendations" class="shell section" aria-label={text.recommendations}>
-        <h2 class="display display-md max-w-[22ch]">{text.recommendations}</h2>
+        <h2 class="display display-md max-w-[22ch] text-[#0a66c2]">{text.recommendations}</h2>
         <div class="mt-10 grid gap-x-8 gap-y-12 md:grid-cols-2">
           {recommendations.map((item) => (
             <figure class="reveal">
@@ -49,3 +55,61 @@ const work = await getWork(lang);
     )
   }
 </BaseLayout>
+
+<style>
+  /* La frase entra palabra por palabra, pasa por los colores de los casos y termina en tinta;
+     las últimas palabras se quedan con el color de acento. */
+  .intro-word {
+    display: inline-block;
+    margin-right: 0.22em;
+    opacity: 0;
+    animation:
+      intro-in 0.9s var(--ease-out-expo) forwards,
+      intro-color 1.6s ease-out forwards;
+    animation-delay: calc(0.25s + var(--w) * 0.09s);
+  }
+
+  .intro-end {
+    animation:
+      intro-in 0.9s var(--ease-out-expo) forwards,
+      intro-color-end 1.6s ease-out forwards;
+    animation-delay: calc(0.25s + var(--w) * 0.09s);
+  }
+
+  @keyframes intro-in {
+    from {
+      opacity: 0;
+      transform: translateY(0.45em) rotate(4deg);
+      filter: blur(8px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+      filter: none;
+    }
+  }
+
+  @keyframes intro-color {
+    0% { color: #5b4bdb; }
+    30% { color: #e4572e; }
+    60% { color: #ffb800; }
+    100% { color: var(--color-ink, #0d0d0c); }
+  }
+
+  @keyframes intro-color-end {
+    0% { color: #5b4bdb; }
+    30% { color: #e4572e; }
+    60% { color: #ffb800; }
+    100% { color: var(--signal); }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .intro-word {
+      opacity: 1;
+      animation: none;
+    }
+    .intro-end {
+      color: var(--signal);
+    }
+  }
+</style>
