@@ -1,5 +1,5 @@
 ---
-import { inkFor } from "../lib/contrast";
+import { contrast, inkFor } from "../lib/contrast";
 import { render } from "astro:content";
 import { Image, getImage } from "astro:assets";
 import Icon from "@/components/ui/Icon.astro";
@@ -23,7 +23,8 @@ const { Content } = await render(item.body);
 const data = item.data;
 const inkTone = inkFor(data.color);
 const ink = inkTone === "light" ? "ink-light" : "ink-dark";
-const nextInk = inkFor(next.data.color) === "light" ? "ink-light" : "ink-dark";
+// El título del siguiente caso va en su color solo si contrasta con el fondo del sitio.
+const nextTitleColor = contrast(next.data.color, "#f3f1ec") >= 3 ? next.data.color : undefined;
 const share = await getImage({ src: data.cover, width: 1200 });
 const [paired, ...wide] = data.stills;
 
@@ -188,17 +189,17 @@ const facts = [
 
   {
     next.id !== item.id && (
-      <a href={workHref(next)} class:list={["on-tint next group block", nextInk]} style={`--tint:${next.data.color}`}>
+      <a href={workHref(next)} class="next group block border-t border-line" style={`--tint:${next.data.color}`}>
         <div class="shell grid items-end gap-10 py-[clamp(4rem,9vw,9rem)] lg:grid-cols-12">
           <div class="lg:col-span-7">
             <p class="inline-flex items-center gap-2 font-medium">
               {text.nextCase}
               <Icon name="arrow-right" class="size-4" />
             </p>
-            <p class="display display-xxl mt-6">{next.data.title}</p>
+            <p class="display display-xxl mt-6" style={nextTitleColor ? `color:${nextTitleColor}` : undefined}>{next.data.title}</p>
             <p class="subhead mt-4 text-[clamp(1.2rem,0.9rem+1.2vw,2rem)]">{next.data.headline}</p>
           </div>
-          <div class="media next-media lg:col-span-5" data-vt={transitionName(next)}>
+          <div class="media next-media lg:col-span-5" data-vt={transitionName(next)} style={`aspect-ratio:${next.data.cover.width}/${next.data.cover.height}`}>
             <Image src={next.data.cover} alt="" widths={[600, 1000, 1400]} sizes="(min-width: 64rem) 40vw, 100vw" class="zoom-img" />
           </div>
         </div>
@@ -263,15 +264,15 @@ const facts = [
     text-wrap: balance;
   }
 
+  /* Foto entera con el color del caso como sombra hacia la izquierda. */
   .next-media {
-    aspect-ratio: 4 / 3;
     border-radius: var(--radius);
-    background: var(--tint);
+    margin-left: 0.6rem;
+    box-shadow: -0.6rem 0.6rem 0 0 var(--tint);
   }
 
   .next-media > :global(img) {
-    object-fit: contain;
-    padding: 6%;
+    border-radius: inherit;
   }
 
   .next-media {
