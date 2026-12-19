@@ -4,10 +4,10 @@ headline: "Dirección de arte en agencia"
 summary: "Campañas, piezas gráficas y videos de caso para marcas de Argentina y Brasil, desarrollados en la agencia Logan."
 disciplines: [branding]
 sector: "Publicidad"
-color: "#E0CFB0"
+color: "#0B559A"
 ink: dark
 cover: ./cover.jpg
-coverAlt: "Cuadernos con la identidad de Logan"
+coverAlt: "Cuadernos, taza y stickers con la identidad de Logan"
 stills:
   - src: ./cover.jpg
     alt: "Cuadernos con la identidad de Logan"
