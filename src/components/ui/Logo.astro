@@ -3,6 +3,7 @@ import { siteConfig } from "@/config/site";
 import { getLang, t } from "@/i18n/ui";
 import { Image } from "astro:assets";
 import portrait from "@/assets/portrait.jpg";
+import pixel from "@/assets/portrait-pixel.png";
 
 interface Props {
   class?: string;
@@ -13,7 +14,10 @@ const role = t(getLang(Astro.url)).role;
 ---
 
 <span class:list={["logo", className]}>
-  <Image src={portrait} alt="" width={96} height={96} class="logo-photo" loading="eager" />
+  <span class="logo-photo">
+    <Image src={portrait} alt="" width={96} height={96} loading="eager" />
+    <Image src={pixel} alt="" width={96} height={96} class="logo-pixel" loading="eager" />
+  </span>
   <span class="logo-text">
     <span class="logo-word">{siteConfig.name}</span>
     <span class="logo-role">{role.split("\n").map((line, i) => (i ? <><br />{line}</> : line))}</span>
@@ -47,10 +51,53 @@ const role = t(getLang(Astro.url)).role;
 
   /* Foto de perfil, de la altura del botón «Escribime». */
   .logo-photo {
+    position: relative;
     width: 2.75rem;
     height: 2.75rem;
     flex: none;
     border-radius: 999px;
+    overflow: hidden;
+  }
+
+  .logo-photo > :global(img) {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
     object-fit: cover;
+  }
+
+  /* Al pasar el cursor aparece la versión pixelada, con un glitch corto. */
+  .logo-photo > :global(.logo-pixel) {
+    opacity: 0;
+    image-rendering: pixelated;
+    background: var(--paper, #f3f1ec);
+  }
+
+  :global(a:hover) .logo-photo > :global(.logo-pixel) {
+    animation: logo-glitch 0.4s steps(1, end) forwards;
+  }
+
+  @keyframes logo-glitch {
+    0% {
+      opacity: 1;
+      clip-path: inset(55% 0 20% 0);
+      transform: translateX(12%);
+      filter: hue-rotate(120deg) saturate(3);
+    }
+    35% {
+      clip-path: inset(10% 0 55% 0);
+      transform: translateX(-10%);
+      filter: none;
+    }
+    70% {
+      clip-path: inset(35% 0 0 0);
+      transform: translateX(5%);
+    }
+    100% {
+      opacity: 1;
+      clip-path: inset(0);
+      transform: none;
+    }
   }
 </style>
