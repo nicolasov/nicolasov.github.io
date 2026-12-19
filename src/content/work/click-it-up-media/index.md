@@ -6,7 +6,7 @@ disciplines: [web]
 color: "#F26A5E"
 ink: dark
 cover: ./cover.jpg
-coverAlt: "Sección del sitio web de Click It Up Media con el proceso de trabajo y una vista de Miami"
+coverAlt: "Sitio web de Click It Up Media en una laptop"
 stills:
   - src: ./cover.jpg
     alt: "Sitio web de Click It Up Media"
