@@ -31,7 +31,7 @@ export const ui = {
     cvLinkedin: "Ver perfil en LinkedIn",
     contactHeading: "Hablemos.",
     contactLead:
-      "Quiero aportar lo que aprendí en más de 20 años a un equipo con ganas de hacer las cosas bien. Si buscás a alguien así, hablemos.",
+      "Quiero aportar lo que aprendí en más de 20 años a un equipo con ganas de hacer las cosas bien. Si buscás a alguien así, me gustaría que me contactes para conversar.",
     contactDescription: "Escribile a Nicolás Oliva Vélez.",
     allWork: "Todos los trabajos",
     factProject: "Proyecto",
@@ -75,7 +75,7 @@ export const ui = {
     cvLinkedin: "View LinkedIn profile",
     contactHeading: "Let's talk.",
     contactLead:
-      "Design, websites and AI automation: if any of this is useful to you, get in touch.",
+      "I want to bring what I have learned over 20+ years to a team that cares about doing things well. If you are looking for someone like that, I would like you to get in touch so we can talk.",
     contactDescription: "Get in touch with Nicolás Oliva Vélez.",
     allWork: "All work",
     factProject: "Project",
