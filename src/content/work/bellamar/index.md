@@ -4,10 +4,10 @@ headline: "Identidad de marca y comunicación"
 summary: "Identidad visual, comunicación en redes sociales y señalética para Bellamar, veterinaria con atención clínica y pet shop."
 disciplines: [branding]
 sector: "Veterinaria"
-color: "#DFC8E6"
+color: "#563A8A"
 ink: dark
 cover: ./cover.jpg
-coverAlt: "Logo de Bellamar"
+coverAlt: "Frente del local de Veterinaria Bellamar con el cartel violeta"
 stills:
   - src: ./cover.jpg
     alt: "Logo de Bellamar"
