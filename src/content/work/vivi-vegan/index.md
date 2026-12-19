@@ -7,7 +7,7 @@ sector: "Gastronomía"
 color: "#E4572E"
 ink: dark
 cover: ./cover.jpg
-coverAlt: "Pieza para redes de Vivi Vegan"
+coverAlt: "Bolsa de tela negra con el logo de Vivi Vegan"
 stills:
   - src: ./cover.jpg
     alt: "Pieza para redes de Vivi Vegan"

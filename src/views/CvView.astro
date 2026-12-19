@@ -1,6 +1,6 @@
 ---
-import { Image } from "astro:assets";
-import portrait from "@/assets/portrait.jpg";
+import Portrait from "@/components/ui/Portrait.astro";
+import SplitText from "@/components/ui/SplitText.astro";
 import { siteConfig } from "@/config/site";
 import { cv } from "@/data/cv";
 import { getLang, t } from "@/i18n/ui";
@@ -17,7 +17,7 @@ const linkedin = siteConfig.socials.find((social) => social.label === "LinkedIn"
   <section class="shell grid items-center gap-10 pt-[calc(var(--header-h)+clamp(3rem,7vw,7rem))] lg:grid-cols-12">
     <div class="lg:col-span-8">
       <h1 class="display display-xl">
-        <span class="mask-line" style="--i:1"><span>{text.cvTitle}</span></span>
+        <SplitText text={text.cvTitle} delay={0.15} />
       </h1>
       <p class="rise mt-8 max-w-[44rem] text-[clamp(1.15rem,1rem+0.45vw,1.4rem)] text-ink-2" style="--i:2">{data.summary}</p>
       {
@@ -31,14 +31,14 @@ const linkedin = siteConfig.socials.find((social) => social.label === "LinkedIn"
       }
     </div>
     <div class="rise order-first lg:order-none lg:col-span-4 lg:justify-self-end" style="--i:2">
-      <Image src={portrait} alt={siteConfig.name} width={640} height={640} class="cv-photo" loading="eager" />
+      <Portrait />
     </div>
   </section>
 
   <section class="shell section grid gap-14 lg:grid-cols-12">
     <div class="grid content-start gap-14 lg:col-span-8">
       <div>
-        <h2 class="cv-title">{data.experienceTitle}</h2>
+        <h2 class="cv-title"><SplitText text={data.experienceTitle} /></h2>
         <ol class="mt-6 divide-y divide-current/15 border-y border-current/15">
           {
             data.experience.map((job) => (
@@ -53,7 +53,7 @@ const linkedin = siteConfig.socials.find((social) => social.label === "LinkedIn"
         </ol>
       </div>
       <div>
-        <h2 class="cv-title">{data.educationTitle}</h2>
+        <h2 class="cv-title"><SplitText text={data.educationTitle} /></h2>
         <ul class="mt-6 grid gap-5">
           {
             data.education.map((study) => (
@@ -71,15 +71,15 @@ const linkedin = siteConfig.socials.find((social) => social.label === "LinkedIn"
 
     <div class="grid content-start gap-12 lg:col-span-4">
       <div>
-        <h2 class="cv-title">{data.skillsTitle}</h2>
+        <h2 class="cv-title"><SplitText text={data.skillsTitle} /></h2>
         <ul class="cv-bullets mt-5 text-[0.95rem]">{data.skills.map((skill) => <li>{skill}</li>)}</ul>
       </div>
       <div>
-        <h2 class="cv-title">{data.languagesTitle}</h2>
+        <h2 class="cv-title"><SplitText text={data.languagesTitle} /></h2>
         <ul class="cv-bullets mt-5 text-[0.95rem]">{data.languages.map((language) => <li>{language}</li>)}</ul>
       </div>
       <div>
-        <h2 class="cv-title">{data.toolsTitle}</h2>
+        <h2 class="cv-title"><SplitText text={data.toolsTitle} /></h2>
         <p class="mt-5 text-[0.95rem] leading-relaxed text-ink-2">{data.tools.join(" · ")}</p>
       </div>
     </div>
@@ -87,13 +87,6 @@ const linkedin = siteConfig.socials.find((social) => social.label === "LinkedIn"
 </BaseLayout>
 
 <style>
-  .cv-photo {
-    width: min(18rem, 60vw);
-    aspect-ratio: 1;
-    border-radius: 999px;
-    object-fit: cover;
-  }
-
   /* Títulos de sección con el color de acento del sitio. */
   .cv-title {
     font-family: var(--font-display);

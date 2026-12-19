@@ -1,0 +1,94 @@
+---
+/**
+ * Texto que entra palabra por palabra cuando aparece en pantalla: sube, se enfoca y pasa
+ * por los colores de los casos hasta quedar en su color final (el `color` del elemento).
+ */
+interface Props {
+  text: string;
+  /** Retraso inicial en segundos. */
+  delay?: number;
+}
+
+const { text, delay = 0 } = Astro.props;
+const words = text.split(" ");
+---
+
+<span class="split" data-split aria-label={text} style={`--d:${delay}s`}>
+  {
+    words.map((word, i) => (
+      <span class="split-word" style={`--w:${i}`} aria-hidden="true">
+        {word}
+      </span>
+    ))
+  }
+</span>
+
+<script>
+  const items = document.querySelectorAll<HTMLElement>("[data-split]");
+  if (!("IntersectionObserver" in window)) items.forEach((el) => el.classList.add("is-in"));
+  else {
+    const observer = new IntersectionObserver(
+      (entries) =>
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          entry.target.classList.add("is-in");
+          observer.unobserve(entry.target);
+        }),
+      { rootMargin: "0px 0px -8% 0px" },
+    );
+    items.forEach((el) => observer.observe(el));
+  }
+</script>
+
+<style>
+  .split-word {
+    display: inline-block;
+    margin-right: 0.22em;
+    opacity: 0;
+  }
+
+  .split-word:last-child {
+    margin-right: 0;
+  }
+
+  .is-in .split-word {
+    animation:
+      split-in 0.9s var(--ease-out-expo) forwards,
+      split-color 1.2s ease-out forwards;
+    animation-delay: calc(var(--d) + var(--w) * 0.08s);
+  }
+
+  @keyframes split-in {
+    from {
+      opacity: 0;
+      transform: translateY(0.5em) rotate(5deg);
+      filter: blur(6px);
+    }
+    to {
+      opacity: 1;
+      transform: none;
+      filter: none;
+    }
+  }
+
+  @keyframes split-color {
+    0% {
+      color: #5b4bdb;
+    }
+    40% {
+      color: #e4572e;
+    }
+    70% {
+      color: #0a66c2;
+    }
+    100% {
+      color: inherit;
+    }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .split-word {
+      opacity: 1;
+    }
+  }
+</style>

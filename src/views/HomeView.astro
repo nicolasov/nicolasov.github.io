@@ -9,6 +9,8 @@ const lang = getLang(Astro.url);
 const text = t(lang);
 const work = await getWork(lang);
 const introWords = text.intro.split(" ");
+// Cada palabra termina en un color distinto: la frase queda multicolor.
+const introColors = ["#5b4bdb", "#e4572e", "#0a66c2", "#c2187a", "#2d1b4e", "#ff4f1a"];
 ---
 
 <BaseLayout>
@@ -16,7 +18,7 @@ const introWords = text.intro.split(" ");
     <h1 class="display display-xl intro max-w-[16ch]" aria-label={text.intro}>
       {
         introWords.map((word, i) => (
-          <span class:list={["intro-word", { "intro-end": i >= introWords.length - 3 }]} style={`--w:${i}`} aria-hidden="true">
+          <span class="intro-word" style={`--w:${i};--end:${introColors[i % introColors.length]}`} aria-hidden="true">
             {word}
           </span>
         ))
@@ -57,8 +59,7 @@ const introWords = text.intro.split(" ");
 </BaseLayout>
 
 <style>
-  /* La frase entra palabra por palabra, pasa por los colores de los casos y termina en tinta;
-     las últimas palabras se quedan con el color de acento. */
+  /* La frase entra palabra por palabra, pasa por los colores de los casos y se queda en un color propio por palabra. */
   .intro-word {
     display: inline-block;
     margin-right: 0.22em;
@@ -66,13 +67,6 @@ const introWords = text.intro.split(" ");
     animation:
       intro-in 0.9s var(--ease-out-expo) forwards,
       intro-color 1.6s ease-out forwards;
-    animation-delay: calc(0.25s + var(--w) * 0.09s);
-  }
-
-  .intro-end {
-    animation:
-      intro-in 0.9s var(--ease-out-expo) forwards,
-      intro-color-end 1.6s ease-out forwards;
     animation-delay: calc(0.25s + var(--w) * 0.09s);
   }
 
@@ -93,14 +87,7 @@ const introWords = text.intro.split(" ");
     0% { color: #5b4bdb; }
     30% { color: #e4572e; }
     60% { color: #ffb800; }
-    100% { color: var(--color-ink, #0d0d0c); }
-  }
-
-  @keyframes intro-color-end {
-    0% { color: #5b4bdb; }
-    30% { color: #e4572e; }
-    60% { color: #ffb800; }
-    100% { color: var(--signal); }
+    100% { color: var(--end); }
   }
 
   @media (prefers-reduced-motion: reduce) {
@@ -108,8 +95,8 @@ const introWords = text.intro.split(" ");
       opacity: 1;
       animation: none;
     }
-    .intro-end {
-      color: var(--signal);
+    .intro-word {
+      color: var(--end);
     }
   }
 </style>
