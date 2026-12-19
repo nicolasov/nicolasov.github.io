@@ -129,6 +129,15 @@ const hrefFor = (path: string) => new URL(path, siteConfig.siteUrl).toString();
       })();
     </script>
     <script is:inline>
+      /* Prueba: «Escribime», el botón de idioma y «volver arriba» toman un color al azar
+         de la paleta de la frase de la portada en cada visita. */
+      (() => {
+        const palette = ["#5b4bdb", "#e4572e", "#0a66c2", "#c2187a", "#2d1b4e", "#ff4f1a"];
+        const pick = () => palette[Math.floor(Math.random() * palette.length)];
+        ["--pop-1", "--pop-2", "--pop-3"].forEach((name) => document.documentElement.style.setProperty(name, pick()));
+      })();
+    </script>
+    <script is:inline>
       (() => {
         const timelines = typeof CSS !== "undefined" && CSS.supports?.("animation-timeline: view()");
         const reduce = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
