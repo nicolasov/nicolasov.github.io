@@ -30,6 +30,7 @@ export const ui = {
     cvDescription: "Currículum de Nicolás Oliva Vélez: experiencia, formación e idiomas.",
     cvLinkedin: "Ver perfil en LinkedIn",
     contactHeading: "Hablemos.",
+    contactLead: "Diseño, sitios web y automatización con IA: si algo de esto te sirve, escribime.",
     contactDescription: "Escribile a Nicolás Oliva Vélez.",
     allWork: "Todos los trabajos",
     factProject: "Proyecto",
@@ -72,6 +73,8 @@ export const ui = {
     cvDescription: "Résumé of Nicolás Oliva Vélez: experience, education and languages.",
     cvLinkedin: "View LinkedIn profile",
     contactHeading: "Let's talk.",
+    contactLead:
+      "Design, websites and AI automation: if any of this is useful to you, get in touch.",
     contactDescription: "Get in touch with Nicolás Oliva Vélez.",
     allWork: "All work",
     factProject: "Project",

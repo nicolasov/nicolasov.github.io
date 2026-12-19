@@ -2,8 +2,8 @@
 import { siteConfig } from "@/config/site";
 import { getLang, t } from "@/i18n/ui";
 import { Image } from "astro:assets";
-import portrait from "@/assets/portrait.jpg";
-import pixel from "@/assets/portrait-pixel.png";
+import portrait from "@/assets/portrait-photo.jpg";
+import pixel from "@/assets/portrait-pixel-art.png";
 
 interface Props {
   class?: string;
@@ -71,7 +71,7 @@ const role = t(getLang(Astro.url)).role;
   .logo-photo > :global(.logo-pixel) {
     opacity: 0;
     image-rendering: pixelated;
-    background: var(--paper, #f3f1ec);
+    background: #e6dcf5;
   }
 
   :global(a:hover) .logo-photo > :global(.logo-pixel) {

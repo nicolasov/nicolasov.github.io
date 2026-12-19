@@ -4,8 +4,8 @@
  * Al pasar el cursor (o tocarla en el celular) vuelve la pixelada.
  */
 import { Image } from "astro:assets";
-import portrait from "@/assets/portrait.jpg";
-import pixel from "@/assets/portrait-pixel.png";
+import portrait from "@/assets/portrait-photo.jpg";
+import pixel from "@/assets/portrait-pixel-art.png";
 import { siteConfig } from "@/config/site";
 ---
 
@@ -31,7 +31,7 @@ import { siteConfig } from "@/config/site";
 <style>
   .portrait {
     position: relative;
-    width: min(18rem, 60vw);
+    width: min(22rem, 70vw);
     aspect-ratio: 1;
     border-radius: 999px;
     overflow: hidden;
@@ -46,8 +46,10 @@ import { siteConfig } from "@/config/site";
     object-fit: cover;
   }
 
+  /* Fondo pastel para que la versión pixelada no quede flotando. */
   .portrait-pixel {
     image-rendering: pixelated;
+    background: #e6dcf5;
   }
 
   [data-still] .portrait-real {

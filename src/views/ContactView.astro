@@ -16,6 +16,7 @@ const text = t(getLang(Astro.url));
     <h1 class="display display-xl">
       <span class="mask-line" style="--i:1"><span>{text.contactHeading}</span></span>
     </h1>
+    <p class="rise mt-6 max-w-[38rem] text-[clamp(1.15rem,1rem+0.45vw,1.4rem)] text-ink-2" style="--i:2">{text.contactLead}</p>
     <p class="rise mt-[clamp(2.5rem,5vw,4rem)]" style="--i:3">
       <a href={`mailto:${siteConfig.email}`} class="display display-md link-under break-all">
         {siteConfig.email}
