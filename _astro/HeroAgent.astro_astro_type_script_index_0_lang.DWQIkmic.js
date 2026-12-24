@@ -1,0 +1,1 @@
+import{t as e}from"./hero-egg.19KEcc0F.js";var t=document.querySelector(`[data-agent]`);t&&e(`agent`,e=>{if(t.dataset.show===`on`||e.x<e.textRight+8)return;let n=e.textRight+40;t.style.left=`${n+(e.width-n-t.offsetWidth)/2}px`,t.style.top=`${(e.height-t.offsetHeight)/2}px`,t.dataset.show=`on`},()=>{t.dataset.show===`on`&&(t.dataset.show=`off`)});
